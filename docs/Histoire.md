@@ -2,7 +2,7 @@
 
 *22 novembre 2026. Plan du nouveau parcours (voir `Concept-adulte.md` v0.2), avant l'écriture du texte complet. La version précédente de l'histoire (12 chapitres, de Lyon à Saint-Marc) est archivée dans `docs/archive/Histoire-v1.md` : on y reprend ce qui marche encore (Lyon, la Côte d'Azur, la Camargue, le Trieux, Bréhat).*
 
-**État** : chapitres 1 à 3 écrits en entier ; plan des chapitres 4 à 10, 6 scènes chacun. Pour chaque scène : ce qui se passe, et une ou deux répliques qui donnent le ton. Le texte complet viendra ensuite, chapitre par chapitre.
+**État** : chapitres 1 à 4 écrits en entier ; plan des chapitres 5 à 10, 6 scènes chacun. Pour chaque scène : ce qui se passe, et une ou deux répliques qui donnent le ton. Le texte complet viendra ensuite, chapitre par chapitre.
 
 ## Conventions
 
@@ -539,16 +539,180 @@
 
 # Chapitre 4 — La Camargue
 
-*On quitte la côte vers l'ouest. Le ciel s'agrandit, les flamants, les chevaux, Aigues-Mortes.*
+*Deux jours entre la mer et les marais. On quitte Cannes vers l'ouest : les flamants roses, les chevaux blancs, Aigues-Mortes, et une nuit au gîte.*
 
-1. **Départ de chez Claire** : au revoir aux enfants (*À la fête !*), la route, la pause pipi au pire moment sur l'autoroute. La navigation : *Dans deux kilomètres, une aire de repos. Soyez patients.*
-2. **Les flamants roses** : de l'eau partout, des oiseaux roses. *Ce sont des flamants roses.* Samo les compte, se perd au-delà de vingt.
-3. **Les chevaux et les taureaux** : chevaux blancs, taureaux noirs. Eric a fait du cheval une fois, il n'était pas très bon, et il le dit sans honte.
-4. **Aigues-Mortes** : les remparts, le sel rose. Samo ramasse un petit caillou blanc : c'est son cadeau pour la fête.
-5. **Le gîte** : l'hôte, les clés, deux chambres, le petit-déjeuner à huit heures. *Ici, on dort bien.*
-6. **Qui ronfle ?** : la nuit, un ronflement. Eric accuse Andrea à travers le mur, Andrea lisait. C'est l'hôte. *Pardon, Andrea.* — *Bonne nuit, Eric.*
+*Texte complet, 6 décembre 2026 (repris des fiches de l'ancien chapitre 2, avec les raccords du nouveau parcours).*
 
-**Reprise des fiches existantes** : l'ancien chapitre 2, réordonné (départ depuis Cannes au lieu de Lyon, la navigation n'y fait plus sa première apparition).
+## Scène 1 — Au revoir
+
+💬 Le matin, devant la maison de Claire. La voiture est prête. Les enfants, non.
+
+🐇 Samo, tu vas partir ?
+
+🎒 Oui. On va partir.
+
+🧢 Tu vas revenir ?
+
+🎒 Euh… À la fête !
+
+🐰🌴 Oui, on va se voir à Pontrieux. Bonne route !
+
+🦊 Merci, Claire. À bientôt !
+
+🐰 Au revoir, Hugo ! Au revoir, Lola !
+
+💬 La voiture part. Lola court derrière jusqu'au coin de la rue.
+
+🧭 Destination : la Camargue. Durée : trois heures.
+
+🐰 Qu'est-ce qu'on va voir en Camargue ?
+
+🦊 Des flamants roses. Et des chevaux, je crois.
+
+🐰 Tu crois ?
+
+🦊 Je ne connais pas la Camargue. On va voir !
+
+## Scène 2 — Une pause
+
+💬 Sur l'autoroute, une heure plus tard.
+
+🎒 Toilettes !
+
+🦊 Maintenant ? Sur l'autoroute ?
+
+🎒 Maintenant !
+
+🐰 Il faut s'arrêter, Eric.
+
+🧭 Dans deux kilomètres, il y a une aire de repos. Soyez patients.
+
+🎒 C'est long, deux kilomètres !
+
+🐰 La navigation t'aide, Eric.
+
+🦊 Elle est très gentille, aujourd'hui.
+
+🧭 Je ne suis pas gentille. Je suis efficace.
+
+💬 L'aire de repos. Samo court aux toilettes. Eric achète un café. Andrea regarde la carte.
+
+🐰 Après, on doit continuer tout droit ?
+
+🦊 Oui. Tout droit jusqu'à la mer.
+
+## Scène 3 — Les flamants roses
+
+💬 La Camargue. Le ciel est grand. Il y a de l'eau partout, et des oiseaux roses.
+
+🎒 Regarde ! Oiseaux roses !
+
+🐰 Ce sont des flamants roses, Samo.
+
+🎒 Un, deux, trois… dix-neuf, vingt… vingt et un… Beaucoup !
+
+🦊 Oui, beaucoup. Ici, il y a des milliers de flamants.
+
+🎒 Je vais compter demain.
+
+🦊 Et là, il y a des chevaux blancs. Et des taureaux noirs, dans le marais.
+
+🐰 Tu aimes les chevaux, Eric ?
+
+🦊 Oui. J'ai fait du cheval une fois. Je ne suis pas très bon.
+
+🐰 Une fois ?
+
+🦊 Une fois. Le cheval est grand, et moi, je ne suis pas à l'aise. Maintenant, je ne monte jamais à cheval.
+
+💬 Andrea rit. Samo rit aussi, sans comprendre.
+
+## Scène 4 — Aigues-Mortes
+
+💬 Aigues-Mortes. Une petite ville entourée de remparts. Autour, les marais, et de l'eau toute rose.
+
+🎒 L'eau est rose !
+
+🐰 Pourquoi elle est rose, Eric ?
+
+🦊 Je ne sais pas.
+
+🐰 Attends, il y a un panneau. Il y a du sel dans l'eau, et de très petites algues. Elles sont roses.
+
+🦊 Bravo. Aujourd'hui, c'est toi, la guide.
+
+🐰 Si tu veux, on va sur les remparts.
+
+🦊 D'accord. Il faut monter beaucoup de marches ?
+
+💬 Sur le chemin, Samo ramasse un petit caillou blanc. Il le met dans sa poche.
+
+🦊 Samo, qu'est-ce que c'est ?
+
+🎒 Cadeau. Pour la fête.
+
+🦊 Un caillou ?
+
+🎒 Un caillou de Camargue. Pour ta maman.
+
+💬 Eric ne dit rien. Il est un peu ému.
+
+🐰 Samo a un cadeau. Et moi, je n'ai pas encore d'idée.
+
+🦊 Tu vas trouver. Si on cherche, on trouve.
+
+## Scène 5 — Le gîte
+
+💬 Le soir. Un petit gîte dans les champs. L'hôte les attend devant la porte.
+
+🧓 Bonsoir. Vous avez une réservation ?
+
+🦊 Oui, au nom d'Eric. Deux chambres.
+
+🧓 Voici les clés. Chambre un et chambre deux. Le petit-déjeuner est à huit heures.
+
+🦊 Merci beaucoup.
+
+💬 La chambre de Samo et d'Eric a deux lits. Celle d'Andrea a un lit, et une grande fenêtre.
+
+🎒 Mon lit !
+
+🦊 Samo, c'est le lit près de la porte. Le mien est près de la fenêtre.
+
+🐰 Bonne nuit, tout le monde. Ici, on va bien dormir.
+
+## Scène 6 — Qui ronfle ?
+
+💬 La nuit. Tout est calme. Mais quelqu'un ronfle, très fort.
+
+🦊 Quel bruit !
+
+🎒 Eric, toi !
+
+🦊 Moi ? Je ne ronfle pas !
+
+💬 Eric frappe au mur : toc, toc.
+
+🐰 Qu'est-ce que c'est ?
+
+🦊 Andrea, tu ronfles !
+
+🐰 Moi ? Je ne dors pas. Je lis !
+
+💬 Silence. Tout le monde écoute. Le bruit continue, de l'autre côté du mur.
+
+🎒 C'est l'hôte !
+
+🦊 Ah. Pardon, Andrea.
+
+🐰 Pas de problème. Bonne nuit, Eric.
+
+💬 Le bruit continue. Eric ne dort pas. Il pense au chalet : là-bas, ce n'est pas l'hôte. Alors, qui ronfle ?
+
+**Faits à vérifier (chapitre 4)**
+- Cannes → Aigues-Mortes : environ 280 km, trois heures par l'autoroute A8 puis A7/A54.
+- Camargue : des milliers de flamants roses (étang de Vaccarès, parc ornithologique du Pont de Gau) ; chevaux camargue nés foncés, blancs à l'âge adulte ; taureaux noirs dans les manades.
+- Aigues-Mortes : remparts du XIIIe siècle, on peut en faire le tour par le haut (environ 1,6 km) ; eau rose des salins, colorée par une micro-algue (*Dunaliella salina*) et de petits crustacés.
 
 ---
 
