@@ -136,6 +136,26 @@ Style: hand-drawn 2D illustration for an original illustrated book (not 3D, not 
 
 ---
 
+## 00. Kit — Enchanté !
+
+Fiche : `md/10_Series_00_KitSurvie_03_dialogue.md` → image `img/illus_00.jpg`
+
+**À joindre** : la planche n° 1, et la photo de référence : [Villeurbanne - Gratte-Ciel - Logement 2014.JPG](https://commons.wikimedia.org/wiki/File:Villeurbanne_-_Gratte-Ciel_-_Logement_2014.JPG) (Xavier Caré, CC BY-SA 3.0), déjà dans `img/` sous le nom `Villeurbanne_Gratte-Ciel_Logement_2014.jpg`.
+
+```
+Use the attached model sheet for the two characters (keep them exactly as designed): the adult red fox Eric and the adult grey hare Andrea. Use the attached photo as the reference for the place: the Gratte-Ciel district of Villeurbanne, near Lyon, with its tall 1930s Art Deco buildings with stepped towers, wide avenue and trees.
+
+Scene: A hand-drawn illustration for an original illustrated book. A memory from a few years ago, a sunny spring morning in Villeurbanne: the small terrace of a neighbourhood café at the foot of the Art Deco towers, a few round tables, a red awning. Eric, the adult red fox, a little younger, stands by a table with a coffee cup in his hand, talking very fast and very cheerfully, his free hand making big gestures. Andrea, the adult grey hare, a little younger, sits at the table with an open French textbook and a notebook, one hand raised politely to stop him, her ears slightly tilted, an amused but completely lost face, as if saying "Slower, please!". A few ordinary humans at the other tables, drawn in the same 2D style, find the animals completely normal. Soft warm colours, a slightly nostalgic light, like a memory.
+
+Characters: Eric, an adult male red fox in his thirties here (bright orange fur, grey-black ear tips, cream muzzle and chest, friendly eyes), wearing a blue zip hoodie over a white T-shirt; Andrea, an adult female grey hare in her thirties here (grey fur, a white blaze from forehead to muzzle, long ears with pink insides, her left ear folded down, calm look), wearing a mint-green top.
+
+Style: hand-drawn 2D illustration for an original illustrated book (not 3D, not pixel art): clean ink outlines, flat colours with soft cel shading, expressive faces. Detailed realistic painted background faithful to the reference photo. 16:9 landscape, 1920×1080. No text, no letters, no speech bubbles, no logos, no watermark (nothing written on the café awning or the book).
+```
+
+**Crédit** : « Illustration générée avec Google Gemini, d'après une photo de Xavier Caré (Wikimedia Commons, CC BY-SA 3.0) » ; elle reste sous CC BY-SA 3.0 avec le nom du photographe.
+
+---
+
 ## 01. Lyon — Fourvière
 
 Fiche : `md/10_Series_01_Lyon_05_fourviere.md` → image `img/illus_01.jpg`
