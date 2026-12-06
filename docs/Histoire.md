@@ -1,8 +1,8 @@
-# Histoire du Tour de France — plan v2
+# Histoire du Tour de France — v2
 
 *22 novembre 2026. Plan du nouveau parcours (voir `Concept-adulte.md` v0.2), avant l'écriture du texte complet. La version précédente de l'histoire (12 chapitres, de Lyon à Saint-Marc) est archivée dans `docs/archive/Histoire-v1.md` : on y reprend ce qui marche encore (Lyon, la Côte d'Azur, la Camargue, le Trieux, Bréhat).*
 
-**État** : chapitres 1 à 8 écrits en entier ; plan des chapitres 9 et 10, 6 scènes chacun. Pour chaque scène : ce qui se passe, et une ou deux répliques qui donnent le ton. Le texte complet viendra ensuite, chapitre par chapitre.
+**État** : les dix chapitres sont écrits en entier (6 décembre 2026).
 
 ## Conventions
 
@@ -1404,27 +1404,271 @@
 
 # Chapitre 9 — Mont-Saint-Michel et Étretat
 
-*Le retour vers Paris passe par la Normandie : le Mont, puis les falaises. L'imparfait arrive avec l'histoire des lieux.*
+*Le retour vers Paris passe par la Normandie : le Mont et sa marée, puis les falaises d'Étretat. L'imparfait arrive avec l'histoire des lieux. Et le mystère du chalet est enfin résolu.*
 
-1. **La baie** : le Mont apparaît au loin. *Avant, c'était une île*, explique un guide. Samo : *Et maintenant ?* — *Maintenant, c'est presque une île.*
-2. **L'abbaye** : les escaliers, les marches, les moines d'autrefois. *Il y avait des moines. Ils vivaient ici.*
-3. **La marée** : la mer monte très vite dans la baie. On regarde depuis les remparts. *C'est plus impressionnant que l'océan à Saint-Marc ?*
-4. **Étretat** : les falaises blanches, l'arche. Eric : *Je n'étais jamais venu ici.* Andrea : *Toi aussi, tu découvres !* Comparatif : *C'est plus beau qu'Annecy ?* — *Non. Mais presque.*
-5. **Les galets** : la plage de galets, Samo lance des cailloux dans l'eau. Andrea raconte à Samo ce qu'il faisait au début du voyage (*Au début, tu ne parlais pas français…*).
-6. **Qui ronfle ? (3)** : la chambre d'hôtes, la nuit, le ronflement. Cette fois, c'est Eric, et Samo a enregistré la preuve sur le téléphone d'Andrea. Eric : *Ce n'est pas moi, c'est l'enregistrement.*
+*Texte complet, 6 décembre 2026.*
+
+## Scène 1 — La baie
+
+💬 Mardi. Après deux heures de route, le Mont-Saint-Michel apparaît au loin, au milieu de la baie : une montagne de pierre, avec une église tout en haut.
+
+🎒 Un château dans la mer !
+
+🦊 C'est une abbaye. Et elle n'est pas vraiment dans la mer.
+
+💬 Une navette les emmène jusqu'au Mont. Une guide parle à un groupe de touristes.
+
+👩‍🏫 Avant, le Mont était une île. Il n'y avait pas de pont. On venait à pied, à marée basse.
+
+🎒 Et maintenant ?
+
+👩‍🏫 Maintenant, c'est presque une île. Il y a un pont, et la mer monte encore autour du Mont.
+
+🐰 C'était dangereux, avant ?
+
+👩‍🏫 Très dangereux. La mer arrivait très vite.
+
+## Scène 2 — L'abbaye
+
+💬 Des escaliers, des escaliers, encore des escaliers. Tout en haut, l'abbaye.
+
+🎒 Encore des marches ?
+
+🦊 Courage, Samo. C'est la dernière.
+
+🐰 Tu dis ça depuis dix minutes.
+
+💬 Dans le cloître, c'est calme. Des colonnes, un petit jardin, le ciel.
+
+👩‍🏫 Avant, il y avait des moines, ici. Ils vivaient là-haut. Ils priaient, ils travaillaient, ils copiaient des livres.
+
+🎒 Ils avaient des vacances ?
+
+👩‍🏫 Non. Jamais.
+
+🎒 Pauvres moines.
+
+## Scène 3 — La marée
+
+💬 Le soir, depuis les remparts. Le sable est immense, gris et brillant. Au loin, une ligne blanche arrive.
+
+🦊 Regarde. C'est la mer qui revient.
+
+💬 La ligne avance. Vite. Très vite. En quelques minutes, l'eau entoure le Mont.
+
+🐰 C'est plus impressionnant qu'à Saint-Marc !
+
+🦊 Beaucoup plus. Ici, ce sont les plus grandes marées d'Europe.
+
+👩‍🏫 On dit que la mer arrive à la vitesse d'un cheval au galop.
+
+🎒 Plus vite qu'Eric à cheval !
+
+🦊 Ce n'est pas difficile.
+
+## Scène 4 — Étretat
+
+💬 Le lendemain, Étretat. Des falaises blanches, très hautes, et une arche de pierre dans la mer, comme une porte.
+
+🐰 C'est la falaise que je connais ! Elle est sur les tableaux de Monet.
+
+🦊 Monet ?
+
+🐰 Le peintre. Il venait ici, il peignait la mer et les falaises.
+
+🦊 Tu sais beaucoup de choses. Moi, je ne suis jamais venu ici.
+
+🐰 Alors toi aussi, tu découvres.
+
+🦊 C'est plus beau qu'Annecy ?
+
+🐰 Non. Mais presque.
+
+## Scène 5 — Les galets
+
+💬 La plage d'Étretat n'a pas de sable : seulement des galets, ronds et gris. Samo lance des cailloux dans l'eau. Plouf. Plouf.
+
+🐰 Samo, tu te souviens ? Au début du voyage, tu ne parlais pas français.
+
+🎒 Si ! Je disais « toilettes ».
+
+🐰 Et « on est arrivés ? ».
+
+🎒 Et « oiseaux roses » !
+
+🐰 Et maintenant, tu parles avec Hugo, avec Lola, avec la boulangère…
+
+🎒 Et avec la navigation !
+
+🧭 Signal perdu.
+
+💬 Un peu plus loin, Eric lance un galet. Il rebondit une fois, deux fois, trois fois sur l'eau.
+
+🎒 Trois ! Eric, tu es le meilleur !
+
+🦊 Enfin un sport où je suis bon.
+
+## Scène 6 — Qui ronfle ? (3)
+
+💬 La nuit, dans une chambre d'hôtes à Étretat. Eric et Samo dans une chambre, Andrea dans la chambre d'à côté. Un ronflement. Très fort.
+
+🐰 Eric ! Tu ronfles !
+
+🦊 Moi ? Je ne ronfle jamais !
+
+💬 Le lendemain matin, au petit-déjeuner, Samo pose le téléphone d'Andrea sur la table. Il appuie sur un bouton. Un ronflement sort du téléphone, très fort. Tout le monde regarde Eric.
+
+🎒 C'est toi. Cette nuit. J'ai enregistré.
+
+🦊 Ce n'est pas moi. C'est l'enregistrement.
+
+🐰 Et au chalet ? C'était qui ?
+
+🦊 Le chalet était vieux. Il craquait.
+
+🎒 Il craquait comme ça ?
+
+💬 Samo appuie encore sur le bouton. Tout le monde rit, même l'hôtesse. Eric aussi, à la fin. Le mystère du chalet est résolu.
+
+**Faits à vérifier (chapitre 9)**
+- Pontrieux → Mont-Saint-Michel : environ 200 km, deux heures et demie ; Mont-Saint-Michel → Étretat : environ 280 km, trois heures.
+- Mont-Saint-Michel : navettes depuis les parkings, pont-passerelle (2014) ; abbaye bénédictine, cloître ; parmi les plus grandes marées d'Europe continentale ; l'image de la mer « à la vitesse d'un cheval au galop » est une expression (exagérée).
+- Étretat : falaises d'Aval et arche, aiguille ; plage de galets ; Claude Monet y a peint de nombreuses toiles dans les années 1880.
 
 ---
 
 # Chapitre 10 — Paris
 
-*La fin du voyage. Enfin la tour Eiffel.*
+*La fin du voyage. Le métro, la Seine, Montmartre, et enfin la tour Eiffel de Samo. Le lendemain, l'aéroport.*
 
-1. **Trop de monde** : on laisse la voiture, on prend le métro. Eric se trompe de ligne : *Je ne connais pas bien Paris, en fait.* La navigation, depuis le téléphone : *Recalcul.*
-2. **La Seine** : les quais, les ponts, les bouquinistes. Pique-nique au bord de l'eau.
-3. **Montmartre** : les escaliers, la vue, les peintres. Samo dessine la tour Eiffel… sans l'avoir encore vue.
-4. **La tour Eiffel** : elle apparaît au bout d'une rue. Samo s'arrête net. *Elle est grande.* Il ne dit plus rien pendant une minute, ce qui ne lui est jamais arrivé.
-5. **En haut** : la ville entière. Samo raconte tout le voyage en français, de Lyon à Paris, avec ses mots. Andrea l'écoute, émue : il parle mieux qu'elle.
-6. **Le départ** : l'aéroport, le lendemain. *On reviendra ?* — *On reviendra.* Andrea : *J'aimerais revoir Annecy.* Eric : *Je sais.* Un dernier regard, et la navigation, dans la poche d'Eric : *Destination atteinte.*
+*Texte complet, 6 décembre 2026.*
+
+## Scène 1 — Le métro
+
+💬 Paris. Trop de voitures, trop de bruit. Eric laisse la voiture à l'hôtel. On prend le métro.
+
+🦊 Alors… Ligne quatre. Non, ligne douze. Ou ligne quatre ?
+
+🐰 Tu connais Paris, non ?
+
+🦊 Pas très bien, en fait. Moi, je suis lyonnais.
+
+🧭 Recalcul de l'itinéraire.
+
+🐰 Même dans le métro, elle parle !
+
+🎒 Le métro, c'est un train sous la terre !
+
+🐰 Qu'est-ce qu'on fera aujourd'hui ?
+
+🦊 Ce matin, on se promènera au bord de la Seine. Cet après-midi, on montera à Montmartre.
+
+🎒 Et la tour Eiffel ?
+
+🦊 Demain. Promis.
+
+## Scène 2 — La Seine
+
+💬 Les quais de la Seine, les ponts, les bouquinistes et leurs boîtes vertes. Pique-nique au bord de l'eau : une baguette, du fromage, des fraises.
+
+🐰 J'aimerais acheter un vieux livre.
+
+🦊 Un livre en français ?
+
+🐰 Pourquoi pas ? Je le lirai doucement. Avec un dictionnaire.
+
+💬 Elle choisit un petit livre ancien, avec des photos en noir et blanc. Sur la couverture, un lac, des montagnes, un palais dans l'eau.
+
+🦊 Sur Annecy. Évidemment.
+
+🐰 Évidemment.
+
+## Scène 3 — Montmartre
+
+💬 Montmartre. Des escaliers, encore. En haut, une grande église blanche, et toute la ville en bas. Sur une petite place, des peintres travaillent.
+
+🎒 Je dessine la tour Eiffel !
+
+🐰 Tu ne l'as pas encore vue.
+
+🎒 Je sais comment elle est. Elle est grande, et elle a quatre pieds.
+
+💬 Un peintre regarde le dessin de Samo.
+
+👨‍🎨 Pas mal, petit ! Quand tu seras grand, tu seras peintre.
+
+🎒 Non. Quand je serai grand, je serai conducteur de train à vapeur.
+
+## Scène 4 — La tour Eiffel
+
+💬 Le lendemain matin. Ils marchent dans une rue. Au bout de la rue, elle apparaît. Samo s'arrête net.
+
+🐰 Samo ?
+
+🎒 Elle est grande.
+
+💬 Samo ne dit plus rien pendant une minute entière. C'est la première fois depuis le début du voyage.
+
+🦊 Elle est plus grande que sur ton dessin ?
+
+🎒 Beaucoup plus grande. Je suis venu pour elle. Parce que c'est la plus belle tour du monde.
+
+🐰 On monte ?
+
+🎒 On monte !
+
+## Scène 5 — En haut
+
+💬 Au sommet, le vent, le ciel, et toute la ville en bas : la Seine, les ponts, Montmartre, les toits gris.
+
+🎒 Je raconte tout le voyage. En français !
+
+🐰 Vas-y.
+
+🎒 On est partis de Lyon. On a pris le tram. Dans les Alpes, on a vu la neige en été. Annecy, c'est la plus belle ville du monde : c'est tata qui le dit. À Nice, j'ai acheté un T-shirt vert. En Camargue, j'ai vu des flamants roses, et j'ai trouvé un caillou.
+
+🦊 Et en Dordogne ?
+
+🎒 En Dordogne, Eric a fait plouf.
+
+🦊 Pas plouf !
+
+🎒 À Saint-Marc, j'étais Monsieur Hulot. À Pontrieux, il y avait la fête. À Bréhat, Lola avait peur, et je lui ai donné la main. Au Mont-Saint-Michel, la mer arrivait très vite. Et à Étretat, Eric ronflait.
+
+🦊 Hé !
+
+🎒 Et maintenant, je suis en haut de la tour Eiffel.
+
+💬 Andrea écoute, émue. Samo parle mieux qu'elle. Presque.
+
+## Scène 6 — Le départ
+
+💬 Le lendemain matin, l'aéroport. Les valises, les billets, le bruit des annonces.
+
+🎒 On reviendra ?
+
+🦊 On reviendra.
+
+🐰 J'aimerais revoir Annecy.
+
+🦊 Je sais.
+
+🐰 Et toi, tu viendras en Slovaquie ?
+
+🦊 Si tu m'invites.
+
+🐰 Je t'invite.
+
+💬 Andrea et Samo passent la porte. Samo se retourne et fait un grand signe. Andrea se retourne aussi, une seconde de plus.
+
+💬 Dans la poche d'Eric, le téléphone vibre. La navigation s'allume, toute seule.
+
+🧭 Destination atteinte.
+
+**Faits à vérifier (chapitre 10)**
+- Étretat → Paris : environ 200 km, deux heures et demie.
+- Métro : lignes 4 et 12 (exemples) ; les bouquinistes et leurs boîtes vertes sur les quais de la Seine ; Montmartre, le Sacré-Cœur, les peintres de la place du Tertre.
+- Tour Eiffel : 330 m, sommet accessible au public à 276 m environ ; « quatre pieds » (les quatre piliers).
 
 ---
 

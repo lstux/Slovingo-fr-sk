@@ -43,6 +43,10 @@ Photos de Wikimedia Commons. Une image est sous la licence de son auteur : à ci
 | Pontrieux 01 à 04, 06 | *à trouver* | la maison de pierre, les lavoirs fleuris, le jardin, la rivière le soir | | |
 | Pontrieux 05 | `Set_dinner_table.jpg` | Set dinner table.jpg (à remplacer par une table de fête dans un jardin) | à vérifier | à vérifier |
 | Bréhat 01 à 06 | *à trouver* | la Vapeur du Trieux, Paimpol, la pointe de l'Arcouest, Bréhat (rochers roses, phare) | | |
+| Mont-Saint-Michel 01 à 06 | *à trouver* | le Mont vu de la baie, l'abbaye et le cloître, la marée, Étretat (falaise d'Aval), la plage de galets | | |
+| Paris 01 | `Paris_at_night.jpg` | Paris at night.jpg (à remplacer par une station de métro) | à vérifier | à vérifier |
+| Paris 02, 03, 05, 06 | *à trouver* | les bouquinistes, Montmartre et la place du Tertre, Paris vu de la tour Eiffel, un aéroport | | |
+| Paris 04 | `Eiffel_Tower_from_the_Tour_Montparnasse_3,_Paris_May_2014.jpg` | Eiffel Tower from the Tour Montparnasse 3, Paris May 2014.jpg | à vérifier | CC BY-SA (version à vérifier) |
 | Nice 01 | `Nice_from_Castle_Hill_01.jpg` | Nice from Castle Hill 01.jpg | Spike | CC BY-SA 4.0 |
 | Nice 02 | `Nice_Promenade_des_Anglais_Plage_1.jpg` | Nice Promenade des Anglais Plage 1.jpg | Zairon | CC BY-SA 4.0 |
 | Nice 03 | `Nice-Saleya2-20071102.jpg` | Nice-Saleya2-20071102.jpg | Patrice Semeria | Domaine public |

@@ -296,3 +296,43 @@ Style: hand-drawn 2D illustration for an original illustrated book (not 3D, not 
 
 **Crédit** : « Illustration générée avec Google Gemini, d'après une photo de [auteur] (Wikimedia Commons, [licence]) ».
 
+---
+
+## 09. Étretat — Les galets
+
+Fiche : `md/10_Series_09_MontSaintMichel_05_les-galets.md` → image `img/illus_09.jpg`
+
+**À joindre** : la planche n° 1, la planche n° 2, et une photo de référence d'Étretat (falaise d'Aval, arche et aiguille, plage de galets), à choisir dans la catégorie Commons *Falaise d'Aval* ; à noter ici avec son auteur et sa licence.
+
+```
+Use the attached model sheets for the characters (keep them exactly as designed): the first sheet for the adult red fox and the adult grey hare, the second sheet for Samo, the small grey hare child. Use the attached photo as the reference for the place: Étretat, white chalk cliffs, the great natural arch and the needle rock in the sea, a beach of round grey pebbles.
+
+Scene: A hand-drawn illustration for an original illustrated book. A bright late afternoon on the pebble beach of Étretat, the white cliffs and the arch behind, calm sea. In the foreground, the adult grey hare, Andrea, sits on the pebbles, her knees up, talking with a tender smile to the small grey hare child, Samo, who stands with a pebble in his hand, explaining something with big gestures. A little further, at the water's edge, the adult red fox, Eric, has just thrown a flat pebble: three small splashes skip on the water, and he raises his fist in quiet triumph. Samo has turned his head towards the splashes, mouth open in admiration.
+
+Characters: Eric, an adult male red fox in his forties (bright orange fur, grey-black ear tips, cream muzzle and chest, a few grey hairs on the cheeks, friendly slightly tired eyes), wearing a blue zip hoodie over a white T-shirt; Andrea, an adult female grey hare in her forties (grey fur, a white blaze from forehead to muzzle, long ears with pink insides, her left ear folded down, calm amused look), wearing a mint-green top; Samo, an 8-year-old male grey hare (same grey fur and white blaze as Andrea, both ears standing up, big curious eyes), in a navy T-shirt with a small mountain print and a red backpack, drawn with small child proportions (large round head, short body).
+
+Style: hand-drawn 2D illustration for an original illustrated book (not 3D, not pixel art): clean ink outlines, flat colours with soft cel shading, expressive faces. Detailed realistic painted background faithful to the reference photo. 16:9 landscape, 1920×1080. No text, no letters, no speech bubbles, no logos, no watermark.
+```
+
+**Crédit** : « Illustration générée avec Google Gemini, d'après une photo de [auteur] (Wikimedia Commons, [licence]) ».
+
+---
+
+## 10. Paris — En haut
+
+Fiche : `md/10_Series_10_Paris_05_en-haut.md` → image `img/illus_10.jpg`
+
+**À joindre** : la planche n° 1, la planche n° 2, et une photo de référence de Paris vu du sommet de la tour Eiffel (la Seine, les ponts, les toits gris), à choisir sur Commons ; à noter ici avec son auteur et sa licence.
+
+```
+Use the attached model sheets for the characters (keep them exactly as designed): the first sheet for the adult red fox and the adult grey hare, the second sheet for Samo, the small grey hare child. Use the attached photo as the reference for the place: Paris seen from the top of the Eiffel Tower, the Seine and its bridges, grey zinc roofs, Montmartre and its white basilica on the horizon.
+
+Scene: A hand-drawn illustration for an original illustrated book. The top platform of the Eiffel Tower, a windy blue sky, the iron lattice framing the view. The small grey hare child, Samo, stands on his tiptoes at the safety grille, arms wide open towards the whole city, telling a story with great enthusiasm, his ears blown by the wind. Behind him, the adult grey hare, Andrea, listens with shining, moved eyes, one hand on her heart. Next to her, the adult red fox, Eric, protests with a raised finger and a laugh, as if Samo had just told something embarrassing about him. A few ordinary human tourists around, drawn in the same 2D style.
+
+Characters: Eric, an adult male red fox in his forties (bright orange fur, grey-black ear tips, cream muzzle and chest, a few grey hairs on the cheeks, friendly slightly tired eyes), wearing a blue zip hoodie over a white T-shirt; Andrea, an adult female grey hare in her forties (grey fur, a white blaze from forehead to muzzle, long ears with pink insides, her left ear folded down, calm amused look), wearing a mint-green top; Samo, an 8-year-old male grey hare (same grey fur and white blaze as Andrea, both ears standing up, big curious eyes), in a navy T-shirt with a small mountain print and a red backpack, drawn with small child proportions (large round head, short body).
+
+Style: hand-drawn 2D illustration for an original illustrated book (not 3D, not pixel art): clean ink outlines, flat colours with soft cel shading, expressive faces. Detailed realistic painted background faithful to the reference photo. 16:9 landscape, 1920×1080. No text, no letters, no speech bubbles, no logos, no watermark.
+```
+
+**Crédit** : « Illustration générée avec Google Gemini, d'après une photo de [auteur] (Wikimedia Commons, [licence]) ».
+

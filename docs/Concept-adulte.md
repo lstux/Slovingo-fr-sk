@@ -39,7 +39,7 @@ Planche de référence : `docs/illustrations/planche-personnages.jpg` et `planch
 | 06 | **Saint-Marc-sur-Mer** | 1 | L'océan, la marée, la plage de Monsieur Hulot | La boulangerie à pied, le sentier côtier | **Chambre d'hôtes** près de la plage |
 | 07 | **Pontrieux** : la fête | 2 | Le port, les lavoirs fleuris | Le repas des 40 ans, la famille au complet | **La maison familiale** |
 | 08 | **Le Trieux et Bréhat** | 2 | Le petit train le long du Trieux jusqu'à Paimpol, l'île de Bréhat | Le phare et les rochers roses, Bréhat à vélo | **La maison familiale** |
-| 09 | **Mont-Saint-Michel et Étretat** | 2 | L'abbaye et la marée, les falaises et l'arche d'Étretat | Les moutons des prés salés, les galets | **Chambre d'hôtes** dans la baie : ronfleur n° 3 (Eric) |
+| 09 | **Mont-Saint-Michel et Étretat** | 2 | L'abbaye et la marée, les falaises et l'arche d'Étretat | Les moutons des prés salés, les galets | **Chambre d'hôtes** à Étretat : ronfleur n° 3 (Eric), qui était aussi celui du chalet |
 | 10 | **Paris** | 2 | La tour Eiffel, la Seine, Montmartre | Un pique-nique au bord de la Seine | **Petit hôtel** sous les toits, puis l'aéroport |
 
 Total : **21 jours** (2 + 3 + 3 + 2 + 2 + 1 + 2 + 2 + 2 + 2).
