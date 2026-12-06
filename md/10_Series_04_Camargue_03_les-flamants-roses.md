@@ -2,7 +2,7 @@
 
 @ img/Flamants_roses_en_Camargue.jpg | Plameniaky v Camargue — Sonia Marotta, CC BY-SA 2.0, Wikimedia Commons
 
-Prichádzate do Camargue. Obloha je široká, všade je voda a v nej ružoví vtáci. Dnes sa naučíš popísať, čo vidíš: **farby**, **veľké a malé veci** a množné číslo.
+Prichádzate do Camargue. Obloha je široká, všade je voda a v nej ružoví vtáci. Dnes sa naučíš popísať, čo vidíš: zhoda prídavného mena, **množné číslo** a zápor **ne … jamais** (nikdy).
 
 ---
 
@@ -53,6 +53,18 @@ Slová na **-eau** a **-al** majú v množnom čísle **-x** alebo **-aux**. Ost
 
 {{C'est un cheval.}} = Je to kôň. {{Ce sont des flamants roses.}} = Sú to plameniaky.
 
+### Ne … jamais = nikdy
+
+Funguje ako **ne … pas**, len namiesto **pas** stojí **jamais**: obopína sloveso.
+
+| Francúzština | Slovenčina |
+|--------------|------------|
+| Je ne monte pas à cheval. | Nejazdím na koni. |
+| Je ne monte jamais à cheval. | Nikdy nejazdím na koni. |
+| Il n'écoute jamais. | Nikdy nepočúva. |
+
+Slovenčina má dva zápory („nikdy ne-“), francúzština tiež: **ne** aj **jamais**.
+
 ---
 
 ## Dialóg
@@ -73,38 +85,54 @@ Slová na **-eau** a **-al** majú v množnom čísle **-x** alebo **-aux**. Ost
 > Ce sont = sú to
 > des flamants roses = plameniaky
 
-! 🎒 Des flamants roses.
-> Plameniaky.
-> Des flamants roses = plameniaky
+! 🎒 Un, deux, trois… dix-neuf, vingt… vingt et un… Beaucoup !
+> Jeden, dva, tri… devätnásť, dvadsať… dvadsaťjeden… Veľa!
+> vingt et un = dvadsaťjeden
+> Beaucoup = veľa
 
-! 🦊 Et là, il y a des chevaux blancs.
-> A tam sú biele kone.
+! 🦊 Oui, beaucoup. Ici, il y a des milliers de flamants.
+> Áno, veľa. Tu sú tisíce plameniakov.
+> Oui, beaucoup = áno, veľa
+> Ici = tu
+> il y a des milliers de flamants = sú tu tisíce plameniakov
+
+! 🎒 Je vais compter demain.
+> Spočítam ich zajtra.
+> Je vais compter = spočítam, idem počítať
+> demain = zajtra
+
+! 🦊 Et là, il y a des chevaux blancs. Et des taureaux noirs, dans le marais.
+> A tam sú biele kone. A čierne býky, v močiari.
 > Et là = a tam
 > il y a = sú tam
 > des chevaux blancs = biele kone
+> des taureaux noirs = čierne býky
+> dans le marais = v močiari
 
 ! 🐰 Tu aimes les chevaux, Eric ?
 > Máš rád kone, Eric?
 > Tu aimes = máš rád
 > les chevaux = kone
 
-! 🦊 Oui. J'ai déjà fait du cheval. Mais je ne suis pas très bon.
-> Áno. Už som jazdil na koni. Ale nie som veľmi dobrý.
+! 🦊 Oui. J'ai fait du cheval une fois. Je ne suis pas très bon.
+> Áno. Raz som jazdil na koni. Nie som veľmi dobrý.
 > Oui = áno
-> J'ai déjà fait du cheval = už som jazdil na koni
-> Mais = ale
+> J'ai fait du cheval = jazdil som na koni
+> une fois = raz, jedenkrát
 > je ne suis pas très bon = nie som veľmi dobrý
 + „Faire du cheval“ = jazdiť na koni. Nové je aj **du**: „du cheval“ ti vysvetlíme neskôr, zatiaľ si zapamätaj celú frázu.
 
-! 🐰 Pas très bon ?
-> Nie veľmi dobrý?
-> Pas très bon = nie veľmi dobrý
+! 🐰 Une fois ?
+> Raz?
+> Une fois = raz
 
-! 🦊 Le cheval est grand. Moi, je ne suis pas à l'aise.
-> Kôň je veľký. Ja sa necítim príjemne.
+! 🦊 Une fois. Le cheval est grand, et moi, je ne suis pas à l'aise. Maintenant, je ne monte jamais à cheval.
+> Raz. Kôň je veľký a ja sa necítim príjemne. Teraz už nikdy nejazdím na koni.
 > Le cheval est grand = kôň je veľký
-> Moi = ja
 > je ne suis pas à l'aise = necítim sa príjemne
+> Maintenant = teraz
+> je ne monte jamais à cheval = nikdy nejazdím na koni
++ {{Monter à cheval}} aj {{faire du cheval}} znamenajú „jazdiť na koni“.
 
 ! 💬 Andrea rit. Samo rit aussi, sans comprendre.
 > Andrea sa smeje. Samo sa smeje tiež, bez toho, aby rozumel.
@@ -129,16 +157,22 @@ Kone z Camargue sa rodia tmavé a postupne bielejú. Dospelý kôň z Camargue j
 | un taureau | býk |
 | un marais | močiar |
 | noir / noire | čierny / čierna |
+| des milliers | tisíce |
 
 ---
 
 ## Ešte pár viet
 
-! 🎒 Il y a des taureaux noirs dans le marais.
-> V močiari sú čierne býky.
-> Il y a = sú tam
-> des taureaux noirs = čierne býky
-> dans le marais = v močiari
+! 🎒 Il y a des oiseaux blancs et des oiseaux roses.
+> Sú tu bieli vtáci a ružoví vtáci.
+> Il y a = sú tu
+> des oiseaux blancs = bieli vtáci
+> des oiseaux roses = ružoví vtáci
+
+! 🦊 Je ne suis jamais à l'aise sur un cheval.
+> Na koni sa nikdy necítim príjemne.
+> Je ne suis jamais à l'aise = nikdy sa necítim príjemne
+> sur un cheval = na koni
 
 ! 🐰 Les chevaux sont blancs. Les taureaux sont noirs.
 > Kone sú biele. Býky sú čierne.

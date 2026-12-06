@@ -89,6 +89,12 @@ Eric a Andrea si tykajú, Eric a Samo tiež. S hostiteľom si Eric a Andrea vyka
 > près de la fenêtre = pri okne
 + **Le mien** = ten môj, moja (zámeno, ktoré nahrádza „mon lit“). Zatiaľ si zapamätaj celú vetu.
 
+! 🐰 Bonne nuit. Ici, on va bien dormir.
+> Dobrú noc. Tu sa dobre vyspíme.
+> Bonne nuit = dobrú noc
+> Ici = tu
+> on va bien dormir = dobre sa vyspíme
+
 ---
 
 ## 🇫🇷 Francúzsky kútik

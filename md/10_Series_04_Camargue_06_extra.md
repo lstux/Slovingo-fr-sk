@@ -2,7 +2,7 @@
 
 @ img/Camargue_coucher_de_soleil_flamants_roses.jpg | Plameniaky pri západe slnka v Camargue — Ryk Florence, CC BY-SA 3.0, Wikimedia Commons
 
-Žiadne nové slovo okrem troch označených. Celá slovná zásoba série je zhrnutá v tabuľke, a potom prežiješ noc v gîte: niekto chrápe a Eric obviňuje Andreu.
+Žiadne nové slovo okrem troch označených. Celá slovná zásoba série je zhrnutá v tabuľke, a potom prežiješ noc v gîte: niekto chrápe, Eric obviňuje Andreu a záhada z Álp sa nevyrieši.
 
 ---
 
@@ -10,6 +10,48 @@
 
 | Francúzština | Slovenčina |
 |--------------|------------|
+| au revoir | dovidenia |
+| à bientôt | čoskoro sa uvidíme |
+| bonne route ! | šťastnú cestu! |
+| revenir | vrátiť sa |
+| la fête | oslava |
+| croire | myslieť si, veriť |
+| derrière | za, vzadu |
+| la durée | trvanie |
+| les toilettes | toalety |
+| l'autoroute | diaľnica |
+| l'aire de repos | odpočívadlo |
+| maintenant | teraz |
+| un café | káva |
+| s'arrêter | zastaviť (sa) |
+| gentil / gentille | milý / milá |
+| efficace | efektívny |
+| un oiseau | vták |
+| un flamant rose | plameniak |
+| un cheval | kôň |
+| le ciel | obloha |
+| l'eau | voda |
+| blanc / blanche | biely / biela |
+| rose | ružový |
+| partout | všade |
+| les remparts | hradby |
+| le sel | soľ |
+| une algue | riasa |
+| un panneau | tabuľa |
+| une marche | schod |
+| un caillou | kamienok |
+| trouver | nájsť |
+| ému / émue | dojatý / dojatá |
+| le gîte | prázdninový dom |
+| la réservation | rezervácia |
+| la clé | kľúč |
+| le petit-déjeuner | raňajky |
+| l'hôte | hostiteľ |
+| ronfler | chrápať |
+| le bruit | hluk |
+| frapper | klopať |
+
+--------------|------------|
 | la voiture | auto |
 | la route | cesta |
 | la navigation | navigácia |
@@ -132,6 +174,15 @@ Eric, Andrea a Samo si tykajú. Hostiteľ v tejto scéne nehovorí.
 > Žiadny problém. Dobrú noc, Eric.
 > Pas de problème = žiadny problém
 > Bonne nuit = dobrú noc
+
+! 💬 Eric ne dort pas. Il pense au chalet : là-bas, il n'y a pas d'hôte. Alors, qui ronfle ?
+> Eric nespí. Myslí na chatu v horách: tam žiadny hostiteľ nie je. Tak kto chrápe?
+> Eric ne dort pas = Eric nespí
+> Il pense au chalet = myslí na chatu
+> là-bas = tam
+> il n'y a pas d'hôte = nie je tam hostiteľ
+> Alors, qui ronfle = tak kto chrápe
++ Záhada z Álp pokračuje: aj v chate v Chamonix niekto v noci chrápal.
 
 ---
 

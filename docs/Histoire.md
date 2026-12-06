@@ -679,7 +679,7 @@
 
 🦊 Samo, c'est le lit près de la porte. Le mien est près de la fenêtre.
 
-🐰 Bonne nuit, tout le monde. Ici, on va bien dormir.
+🐰 Bonne nuit. Ici, on va bien dormir.
 
 ## Scène 6 — Qui ronfle ?
 
@@ -707,7 +707,7 @@
 
 🐰 Pas de problème. Bonne nuit, Eric.
 
-💬 Le bruit continue. Eric ne dort pas. Il pense au chalet : là-bas, ce n'est pas l'hôte. Alors, qui ronfle ?
+💬 Eric ne dort pas. Il pense au chalet : là-bas, il n'y a pas d'hôte. Alors, qui ronfle ?
 
 **Faits à vérifier (chapitre 4)**
 - Cannes → Aigues-Mortes : environ 280 km, trois heures par l'autoroute A8 puis A7/A54.

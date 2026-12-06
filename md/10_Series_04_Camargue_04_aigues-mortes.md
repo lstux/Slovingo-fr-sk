@@ -2,7 +2,7 @@
 
 @ img/Aigues-Mortes_Tour_de_Constance_sunset.jpg | Tour de Constance a hradby Aigues-Mortes pri západe slnka — Benjamin Smith, CC BY-SA 4.0, Wikimedia Commons
 
-Aigues-Mortes je malé mesto obklopené vysokými múrmi, s ružovou soľou v močiaroch. Eric tu už raz bol a veľmi sa mu tu páčilo. Dnes sa naučíš povedať, **kde si** a **kam ideš**: predložky **à**, **en**, **dans** a **au**.
+Aigues-Mortes je malé mesto obklopené hradbami, a okolo neho je voda celá ružová. Eric nevie prečo, Andrea si prečíta tabuľu. A Samo nájde darček na oslavu. Dnes sa naučíš povedať, **kde si**: predložky **à**, **en**, **au** a **dans**, a vetu s **si** (ak).
 
 ---
 
@@ -10,22 +10,22 @@ Aigues-Mortes je malé mesto obklopené vysokými múrmi, s ružovou soľou v mo
 
 | Francúzština | Slovenčina |
 |--------------|------------|
-| un mur | múr |
+| les remparts | hradby |
 | le sel | soľ |
-| magnifique | nádherný, nádherná |
-| vieux / vieille | starý / stará |
-| visiter | navštíviť, pozrieť si |
-| adorer | zbožňovať |
-| entouré de | obklopený čím |
-| déjà | už |
+| une algue | riasa |
+| un panneau | tabuľa, informačná tabuľa |
+| une marche | schod |
+| un caillou | kamienok |
+| trouver | nájsť |
+| ému / émue | dojatý / dojatá |
 
-Už známe, na zopakovanie: {{la ville}}, {{un marais}}, {{rose}}, {{c'est joli}}
+Už známe, na zopakovanie: {{chercher}}, {{un cadeau}}, {{la fête}}, {{rose}}
 
 ---
 
 ## Dnes sa učíme…
 
-### Kde? À, en, dans, au
+### Kde? À, en, au, dans
 
 | Francúzština | Slovenčina |
 |--------------|------------|
@@ -38,65 +38,119 @@ Už známe, na zopakovanie: {{la ville}}, {{un marais}}, {{rose}}, {{c'est joli}
 - **à** pred mestom: {{à Lyon}}, {{à Paris}}
 - **en** pred ženským názvom krajiny alebo regiónu: {{en France}}, {{en Camargue}}
 - **au** pred mužským názvom krajiny: {{au Portugal}}
-- **dans** pred konkrétnym miestom alebo vecou: {{dans l'eau}}, {{dans la ville}}
+- **dans** pred konkrétnym miestom alebo vecou: {{dans l'eau}}, {{dans la poche}}
 
-### J'ai déjà visité
+### Si + prítomný čas = ak
 
-{{J'ai déjà visité Aigues-Mortes.}} = Už som Aigues-Mortes navštívil. **Déjà** znamená „už“ a stojí pred príčastím. Minulý čas ti vysvetlíme neskôr: zatiaľ si zapamätaj vetu.
+Po **si** (ak) ide vo francúzštine prítomný čas, aj keď hovoríš o budúcnosti:
+
+| Francúzština | Slovenčina |
+|--------------|------------|
+| Si tu veux, on va sur les remparts. | Ak chceš, pôjdeme na hradby. |
+| Si on cherche, on trouve. | Kto hľadá, nájde. |
+| S'il fait beau, on va à la plage. | Ak bude pekne, pôjdeme na pláž. |
+
+Pred **il** sa **si** skracuje na **s'**: {{s'il fait beau}}. Pred **tu** a **on** nie.
 
 ---
 
 ## Dialóg
 
-! 💬 Aigues-Mortes. Une petite ville entourée de remparts. Il y a du sel rose dans les marais.
-> Aigues-Mortes. Malé mesto obklopené hradbami. V močiaroch je ružová soľ.
+! 💬 Aigues-Mortes. Une petite ville entourée de remparts. Autour, les marais, et de l'eau toute rose.
+> Aigues-Mortes. Malé mesto obklopené hradbami. Okolo močiare a voda celá ružová.
 > Une petite ville = malé mesto
 > entourée de remparts = obklopené hradbami
-+ {{Les remparts}} sú mestské hradby. V bežnej reči sa o nich dá povedať aj {{les murs}}.
-> Il y a du sel rose = je tam ružová soľ
-> dans les marais = v močiaroch
+> Autour = okolo
+> les marais = močiare
+> de l'eau toute rose = voda celá ružová
 
-! 🦊 Voilà Aigues-Mortes. J'ai déjà visité cette ville. Je l'adore.
-> Toto je Aigues-Mortes. Toto mesto som už navštívil. Zbožňujem ho.
-> Voilà = toto je
-> J'ai déjà visité = už som navštívil
-> cette ville = toto mesto
-> Je l'adore = zbožňujem ho
-+ **L'** je zámeno „ho“: {{Je l'adore.}} = Zbožňujem ho (to mesto). Zatiaľ si zapamätaj celú vetu.
+! 🎒 L'eau est rose !
+> Voda je ružová!
+> L'eau est rose = voda je ružová
 
-! 🐰 Pourquoi ?
-> Prečo?
+! 🐰 Pourquoi elle est rose, Eric ?
+> Prečo je ružová, Eric?
 > Pourquoi = prečo
+> elle est rose = je ružová
 
-! 🦊 Les murs sont très vieux. Et il y a du sel rose, juste là.
-> Múry sú veľmi staré. A je tam ružová soľ, hneď tam.
-> Les murs sont = múry sú
-> très vieux = veľmi staré
-> Et il y a = a je tam
-> du sel rose = ružová soľ
-> juste là = hneď tam
+! 🦊 Je ne sais pas.
+> Neviem.
+> Je ne sais pas = neviem
 
-! 🎒 Du sel rose ?
-> Ružová soľ?
-> Du sel rose = ružová soľ
+! 🐰 Attends, il y a un panneau. Il y a du sel dans l'eau, et de très petites algues. Elles sont roses.
+> Počkaj, je tu tabuľa. Vo vode je soľ a veľmi malé riasy. Sú ružové.
+> Attends = počkaj
+> il y a un panneau = je tu tabuľa
+> du sel = soľ
+> dans l'eau = vo vode
+> de très petites algues = veľmi malé riasy
+> Elles sont roses = sú ružové
 
-! 🦊 Oui. Dans l'eau, il y a un peu de rose. C'est joli, non ?
-> Áno. Vo vode je trochu ružovej. Je to pekné, však?
-> Dans l'eau = vo vode
-> il y a un peu de rose = je tam trochu ružovej
-> C'est joli, non = je to pekné, však
+! 🦊 Bravo. Aujourd'hui, c'est toi, la guide.
+> Bravo. Dnes si sprievodkyňa ty.
+> Aujourd'hui = dnes
+> c'est toi, la guide = sprievodkyňa si ty
++ {{Le guide}} je sprievodca, {{la guide}} sprievodkyňa.
 
-! 🐰 C'est magnifique.
-> Je to nádherné.
-> C'est magnifique = je to nádherné
+! 🐰 Si tu veux, on va sur les remparts.
+> Ak chceš, pôjdeme na hradby.
+> Si tu veux = ak chceš
+> on va sur les remparts = pôjdeme na hradby
+
+! 🦊 D'accord. Il faut monter beaucoup de marches ?
+> Dobre. Treba vyjsť veľa schodov?
+> D'accord = dobre
+> Il faut monter = treba vyjsť
+> beaucoup de marches = veľa schodov
+
+! 💬 Sur le chemin, Samo ramasse un petit caillou blanc. Il le met dans sa poche.
+> Cestou Samo zdvihne malý biely kamienok. Dá si ho do vrecka.
+> Sur le chemin = cestou
+> Samo ramasse = Samo zdvihne
+> un petit caillou blanc = malý biely kamienok
+> Il le met dans sa poche = dá si ho do vrecka
+
+! 🦊 Samo, qu'est-ce que c'est ?
+> Samo, čo je to?
+> qu'est-ce que c'est = čo je to
+
+! 🎒 Cadeau. Pour la fête.
+> Darček. Na oslavu.
+> Cadeau = darček
+> Pour la fête = na oslavu
+
+! 🦊 Un caillou ?
+> Kamienok?
+> Un caillou = kamienok
+
+! 🎒 Un caillou de Camargue. Pour ta maman.
+> Kamienok z Camargue. Pre tvoju mamu.
+> Un caillou de Camargue = kamienok z Camargue
+> Pour ta maman = pre tvoju mamu
+
+! 💬 Eric ne dit rien. Il est un peu ému.
+> Eric nič nepovie. Je trochu dojatý.
+> Eric ne dit rien = Eric nič nepovie
+> Il est un peu ému = je trochu dojatý
+
+! 🐰 Samo a un cadeau. Et moi, je n'ai pas encore d'idée.
+> Samo má darček. A ja ešte nemám nápad.
+> Samo a un cadeau = Samo má darček
+> je n'ai pas encore d'idée = ešte nemám nápad
++ Po zápore sa **une** mení na **de**: {{j'ai une idée}}, ale {{je n'ai pas d'idée}}. Viac o tom v ďalšej sérii.
+
+! 🦊 Tu vas trouver. Si on cherche, on trouve.
+> Nájdeš. Kto hľadá, nájde.
+> Tu vas trouver = nájdeš
+> Si on cherche, on trouve = kto hľadá, nájde
 
 ---
 
 ## 🇫🇷 Francúzsky kútik
 
-Aigues-Mortes obklopujú **remparts**, mestské hradby zo 13. storočia, ktoré sú dodnes zachované. Mesto sa kedysi nachádzalo pri mori, dnes je medzi močiarmi a lagúnami. Názov znamená „mŕtve vody“ (**eaux mortes**).
+Aigues-Mortes obklopujú **remparts**, mestské hradby z 13. storočia, ktoré sú dodnes zachované. Dá sa po nich prejsť okolo celého mesta, asi 1,6 kilometra. Mesto kedysi ležalo pri mori, dnes je medzi močiarmi a lagúnami. Názov znamená „mŕtve vody“ (**eaux mortes**).
 
-Soľ sa tu ťaží zo soľných polí, **les salins**. Voda v niektorých bazénoch je ružová: zafarbujú ju mikroskopické riasy a baktérie, ktoré žijú v slanej vode. Z týchto polí pochádza aj **la fleur de sel**, jemná soľ, ktorá sa zbiera zo hladiny.
+Soľ sa tu ťaží zo soľných polí, **les salins**. Voda v niektorých bazénoch je ružová: zafarbuje ju mikroskopická riasa, ktorá žije v slanej vode. Z týchto polí pochádza aj **la fleur de sel**, jemná soľ, ktorá sa zbiera z hladiny.
 
 ---
 
@@ -104,7 +158,7 @@ Soľ sa tu ťaží zo soľných polí, **les salins**. Voda v niektorých bazén
 
 | Francúzština | Slovenčina |
 |--------------|------------|
-| les remparts | hradby |
+| la poche | vrecko |
 | la fleur de sel | jemná soľ (kvet soli) |
 | la lagune | lagúna |
 
@@ -118,8 +172,7 @@ Soľ sa tu ťaží zo soľných polí, **les salins**. Voda v niektorých bazén
 > en Camargue = v Camargue
 > à Aigues-Mortes = v Aigues-Mortes
 
-! 🎒 Il y a du sel dans l'eau !
-> Vo vode je soľ!
-> Il y a = je tam
-> du sel = soľ
-> dans l'eau = vo vode
+! 🎒 Le caillou est dans ma poche !
+> Kamienok je v mojom vrecku!
+> Le caillou = kamienok
+> dans ma poche = v mojom vrecku
