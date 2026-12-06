@@ -1,6 +1,6 @@
 # Crédits des images
 
-Photos de Wikimedia Commons. Une image est sous la licence de son auteur : à citer dans la légende de la fiche, et à conserver ici. Les images d'avant le Tour de France (anciennes séries) n'ont pas encore leurs crédits relevés ici.
+Photos de Wikimedia Commons. Une image est sous la licence de son auteur : à citer dans la légende de la fiche, et à conserver ici. Les images d'avant le Tour de France (anciennes séries) n'ont pas encore leurs crédits relevés ici. *À trouver* et *à vérifier* : Wikimedia Commons était inaccessible depuis la session du 6 décembre 2026 ; photos et licences à compléter.
 
 | Fiche | Fichier | Photo | Auteur | Licence |
 |---|---|---|---|---|
@@ -28,6 +28,18 @@ Photos de Wikimedia Commons. Une image est sous la licence de son auteur : à ci
 | Camargue 04 | `Aigues-Mortes_Tour_de_Constance_sunset.jpg` | Aigues-Mortes - Ramparts at sunset - 04.jpg | Benjamin Smith | CC BY-SA 4.0 |
 | Camargue 05 | `Mas_camarguais_rehabilite.jpg` | 51 Mas camarguais réhabilité.jpg | Deuxtroy | CC BY-SA 3.0 |
 | Camargue 06 | `Camargue_coucher_de_soleil_flamants_roses.jpg` | Camargue - Coucher de soler et flamants roses.JPG | Ryk Florence | CC BY-SA 3.0 |
+| Dordogne 01 | `French_Countryside_(215837655).jpeg` | French Countryside (215837655).jpeg | à vérifier | à vérifier |
+| Dordogne 02 | *à trouver* | un camping au bord de la Dordogne | | |
+| Dordogne 03 | *à trouver* | canoës sur la Dordogne | | |
+| Dordogne 04 | `La_Roque-Gageac_-_02.jpg` | La Roque-Gageac - 02.jpg | Benjamin Smith | CC BY-SA 4.0 |
+| Dordogne 05 | `Different_kind_of_bread_in_a_basket.jpg` | Different kind of bread in a basket.jpg (à remplacer par le marché de Sarlat) | Pauloleong2002 | à vérifier |
+| Dordogne 06 | *à trouver* | la Dordogne le soir, ou un ciel étoilé | | |
+| Saint-Marc 01 | `Plage_de_La_Baule-Escoublac_01.JPG` | Plage de La Baule-Escoublac 01.JPG | Wikineptune | à vérifier |
+| Saint-Marc 02 | *à trouver* | la plage de Saint-Marc à marée basse | | |
+| Saint-Marc 03 | `Saint-Marc_Hôtel_de_la_Plage.JPG` | Saint-Marc Hôtel de la Plage.JPG (ou « Saint-Marc-sur-Mer, statue de M. Hulot et Hôtel de la Plage.JPG », même auteur) | Demeester | à vérifier |
+| Saint-Marc 04 | *à trouver* | le sentier des douaniers à Saint-Marc | | |
+| Saint-Marc 05 | `Morning-breakfast-croissant_(24244330501).jpg` | Morning-breakfast-croissant (24244330501).jpg | Pixel.la | CC0 |
+| Saint-Marc 06 | `Morning_baguettes.jpg` | Morning baguettes.jpg | Julie Kertesz | à vérifier (Flickr) |
 | Nice 01 | `Nice_from_Castle_Hill_01.jpg` | Nice from Castle Hill 01.jpg | Spike | CC BY-SA 4.0 |
 | Nice 02 | `Nice_Promenade_des_Anglais_Plage_1.jpg` | Nice Promenade des Anglais Plage 1.jpg | Zairon | CC BY-SA 4.0 |
 | Nice 03 | `Nice-Saleya2-20071102.jpg` | Nice-Saleya2-20071102.jpg | Patrice Semeria | Domaine public |

@@ -2,7 +2,7 @@
 
 *22 novembre 2026. Plan du nouveau parcours (voir `Concept-adulte.md` v0.2), avant l'écriture du texte complet. La version précédente de l'histoire (12 chapitres, de Lyon à Saint-Marc) est archivée dans `docs/archive/Histoire-v1.md` : on y reprend ce qui marche encore (Lyon, la Côte d'Azur, la Camargue, le Trieux, Bréhat).*
 
-**État** : chapitres 1 à 4 écrits en entier ; plan des chapitres 5 à 10, 6 scènes chacun. Pour chaque scène : ce qui se passe, et une ou deux répliques qui donnent le ton. Le texte complet viendra ensuite, chapitre par chapitre.
+**État** : chapitres 1 à 6 écrits en entier ; plan des chapitres 7 à 10, 6 scènes chacun. Pour chaque scène : ce qui se passe, et une ou deux répliques qui donnent le ton. Le texte complet viendra ensuite, chapitre par chapitre.
 
 ## Conventions
 
@@ -718,27 +718,377 @@
 
 # Chapitre 5 — La Dordogne
 
-*Une longue route vers l'ouest. Une région que personne ne connaît, Eric compris. Villages perchés, canoë, marché.*
+*Une longue route vers l'ouest, vers une région que personne ne connaît, Eric compris. Le camping au bord de la rivière, le canoë, les villages dans la falaise, et le marché de Sarlat, où Andrea trouve enfin le cadeau.*
 
-1. **La longue route** : beaucoup de kilomètres. *On est arrivés ?* (dix fois). Eric avoue : *Je ne connais pas du tout la Dordogne.* Andrea : *Super. On découvre tous les trois.*
-2. **Le camping** : au bord de la rivière. Eric monte la tente, elle ne tient pas debout ; le voisin propose son aide, Eric refuse, puis accepte. La navigation : *Signal perdu.*
-3. **Le canoë** : descente de la Dordogne. *Tu sais nager ?* — *Oui, je sais nager.* Le canoë d'Eric et Samo tourne en rond ; celui d'Andrea file droit.
-4. **Les villages** : La Roque-Gageac, les maisons collées à la falaise, un château. Andrea : *C'est presque aussi beau qu'Annecy.*
-5. **Le marché de Sarlat** : du fromage, des noix, du pain. Le partitif en action : *Je voudrais du fromage.* Samo corrige Andrea pour la première fois (*Pas « un pain », tata : « du pain » !*). Andrea trouve enfin le cadeau des 40 ans.
-6. **Le soir au camping** : pique-nique, étoiles, le cadeau caché dans la voiture. Lucia appelle en visio ; Samo lui raconte sa journée en mélangeant slovaque et français.
+*Texte complet, 6 décembre 2026.*
+
+## Scène 1 — La longue route
+
+💬 Le matin, au gîte. Le petit-déjeuner, puis la route. Beaucoup de route.
+
+🧭 Destination : la Dordogne. Durée : cinq heures.
+
+🐰 Cinq heures ?
+
+💬 Dix minutes plus tard.
+
+🎒 On est arrivés ?
+
+🦊 Non, Samo.
+
+💬 Une heure plus tard.
+
+🎒 On est arrivés ?
+
+🐰 Non !
+
+💬 Trois heures plus tard, Samo ne demande plus. Il dort.
+
+🐰 Tu connais la Dordogne, Eric ?
+
+🦊 Pas du tout. C'est la première fois.
+
+🐰 Super. On découvre tous les trois.
+
+🎒 J'ai faim !
+
+🦊 Ah, tu ne dors plus. Moi aussi, j'ai faim. Et j'ai soif.
+
+🐰 On peut s'arrêter ?
+
+🧭 Dans dix kilomètres, il y a une aire de repos.
+
+🎒 Je mange un sandwich et je bois de l'eau. Beaucoup d'eau !
+
+## Scène 2 — Le camping
+
+💬 Un camping au bord de la Dordogne. Des arbres, la rivière, des tentes de toutes les couleurs.
+
+🦊 Bonjour. Nous avons une réservation. Un emplacement pour une tente, deux nuits.
+
+👩‍💼 Bonjour ! Emplacement douze, au bord de l'eau. Vous pouvez garer la voiture à côté.
+
+💬 Eric sort la tente du coffre de toit. Dix minutes. Vingt minutes. La tente ne tient pas debout.
+
+🧔 Bonjour ! Je peux vous aider ?
+
+🦊 Non, merci. Je sais faire.
+
+💬 La tente tombe.
+
+🦊 … En fait, oui. Vous pouvez m'aider ?
+
+🧔 Bien sûr !
+
+💬 Cinq minutes plus tard, la tente est debout. Andrea dit quelque chose à Samo en slovaque. Samo rit très fort.
+
+🦊 Qu'est-ce qu'elle dit ?
+
+🎒 Rien !
+
+🧭 Signal perdu.
+
+🐰 Même la navigation est en vacances.
+
+## Scène 3 — Le canoë
+
+💬 Le lendemain matin. Une location de canoës, au bord de la rivière.
+
+👨 Bonjour ! Vous savez nager ?
+
+🐰 Oui, je sais nager.
+
+🎒 Moi aussi ! Je sais nager !
+
+🦊 Oui… Je sais nager. Un peu.
+
+👨 Mettez les gilets, s'il vous plaît. Vous prenez deux canoës ?
+
+🐰 Oui. Je prends le petit. Eric et Samo prennent le grand.
+
+💬 Le canoë d'Andrea file tout droit. Celui d'Eric et de Samo tourne en rond.
+
+🐰 Eric ! C'est par là !
+
+🦊 Je sais ! Samo, à droite !
+
+🎒 C'est où, à droite ?
+
+💬 Ils arrivent enfin, tout mouillés. Andrea les attend sur la plage, avec un grand sourire.
+
+## Scène 4 — La Roque-Gageac
+
+💬 La Roque-Gageac. Des maisons couleur de miel, collées à la falaise, au-dessus de la rivière. Plus loin, sur une colline, un château.
+
+🐰 Les maisons sont dans la falaise !
+
+🦊 Je ne connais pas ce village. C'est très beau.
+
+🎒 Il y a des bateaux, des canards, et du soleil partout !
+
+🎒 Un château ! Je peux monter ?
+
+🦊 Si tu veux. Mais il faut marcher.
+
+🐰 C'est presque aussi beau qu'Annecy.
+
+🦊 Presque ?
+
+🐰 Presque.
+
+## Scène 5 — Le marché de Sarlat
+
+💬 Sarlat, le mercredi matin. C'est jour de marché. Il y a du monde partout, et des odeurs de fromage, de fraises et de pain chaud.
+
+🐰 Bonjour. Je voudrais du fromage, s'il vous plaît.
+
+🧑‍🌾 Du cabécou ? C'est un petit fromage de chèvre, d'ici.
+
+🐰 Oui, trois cabécous. Et je voudrais… du noix.
+
+🎒 Des noix, tata ! Des noix !
+
+🧑‍🌾 Il a raison, le petit. Des noix.
+
+💬 Andrea rit. Samo est très fier.
+
+🦊 Et du vin ? Une bouteille de vin de Bergerac ?
+
+🐰 Non, pas de vin, merci. Ce soir, on boit de l'eau.
+
+💬 Au bout du marché, un vieil artisan vend des boîtes en bois. Andrea s'arrête. Eric et Samo, eux, restent devant les fromages.
+
+🐰 Elle est en quel bois, cette boîte ?
+
+👴 En noyer. Le noyer, c'est l'arbre des noix.
+
+🐰 Je voudrais cette boîte. C'est un cadeau.
+
+👴 Pour qui ?
+
+🐰 Pour des amis. Ils fêtent leurs quarante ans de mariage.
+
+👴 Quarante ans ! Alors je mets un ruban.
+
+💬 Andrea cache la boîte dans son sac. Eric ne voit rien. Samo, si.
+
+🐰 Chut, Samo.
+
+🎒 Chut.
+
+## Scène 6 — Le soir au camping
+
+💬 Le soir, devant la tente. Un pique-nique : du pain, du cabécou, des noix, des tomates, de l'eau.
+
+🎒 J'ai encore faim !
+
+🦊 Tu veux du fromage ?
+
+🎒 Non. Je voudrais des noix.
+
+💬 Le téléphone d'Andrea sonne. C'est Lucia, la maman de Samo, en visio.
+
+💬 Samo lui raconte sa journée. Il mélange tout : le slovaque, le français et les mains.
+
+🎒 Kanoe… tourne, tourne, tourne ! Eric… plouf !
+
+🦊 Pas plouf ! Juste un peu mouillé !
+
+💬 Lucia rit. En slovaque, elle demande à Andrea si Samo parle français, maintenant. Andrea répond que oui. Un peu. Et plus vite qu'elle.
+
+💬 La nuit tombe. Au-dessus de la rivière, il y a des étoiles. Beaucoup d'étoiles.
+
+🦊 Regarde, Samo. Tu peux compter les étoiles ?
+
+🎒 Non. Je vais compter demain.
+
+💬 Dans la voiture, sous un pull, une boîte en noyer attend, avec son ruban.
+
+**Faits à vérifier (chapitre 5)**
+- Aigues-Mortes → La Roque-Gageac : environ 430 km, quatre heures et demie à cinq heures.
+- Campings et locations de canoës au bord de la Dordogne, entre Vitrac, La Roque-Gageac et Beynac.
+- La Roque-Gageac : maisons en pierre ocre au pied de la falaise ; châteaux de Castelnaud et de Beynac tout près.
+- Marché de Sarlat : mercredi matin et samedi ; cabécou (petit fromage de chèvre, AOP Rocamadour pour le voisin du Lot) ; noix du Périgord (AOP) ; vin de Bergerac.
 
 ---
 
 # Chapitre 6 — Saint-Marc-sur-Mer
 
-*Une seule journée, mais un moment : l'océan, pour la première fois pour Samo, et presque pour Andrea.*
+*Une seule journée, mais un moment : l'océan, pour la première fois pour Samo, et presque pour Andrea. La marée, Monsieur Hulot, le sentier au-dessus de la mer, un coup de téléphone à Martine, et des croissants.*
 
-1. **L'océan** : la route arrive sur la côte. Samo : *C'est la mer ?* — *C'est l'océan. L'océan Atlantique.* — *Il est grand.*
-2. **La marée** : le matin, la mer est loin ; l'après-midi, elle est là. *La marée monte à quelle heure ?* — *À seize heures et quart.* L'heure s'apprend avec la marée.
-3. **La boulangerie** : à pied, le matin, depuis la chambre d'hôtes. Andrea demande son chemin, se trompe, trouve. Croissants pour tout le monde.
-4. **La plage de Monsieur Hulot** : la statue du personnage, la plage, le sentier côtier. Eric explique en deux phrases qui est Monsieur Hulot ; Samo imite sa démarche.
-5. **Le sentier côtier** : promenade le soir, les rochers, les bateaux au loin. Avant, pendant, après : *Après Saint-Marc, c'est la Bretagne. Et après la Bretagne ?* — *La tour Eiffel !*
-6. **La chambre d'hôtes** : l'hôtesse explique la clé, le petit-déjeuner, l'heure de départ. Eric appelle Martine : *On arrive demain.* Martine, ravie, demande ce qu'Andrea aime manger.
+*Texte complet, 6 décembre 2026.*
+
+## Scène 1 — L'océan
+
+💬 Après une longue route, la voiture arrive sur la côte. Un grand ciel, une grande plage, et de l'eau jusqu'à l'horizon.
+
+🎒 C'est la mer ?
+
+🦊 C'est l'océan. L'océan Atlantique.
+
+🎒 Il est grand.
+
+🐰 Plus grand que la Méditerranée ?
+
+🦊 Beaucoup plus grand. De l'autre côté, c'est l'Amérique.
+
+🎒 On va en Amérique ?
+
+🦊 Non. Ce soir, on va à la plage. Demain, on va à Pontrieux, chez mes parents.
+
+🧭 Vous êtes arrivés à Saint-Marc-sur-Mer.
+
+🎒 On est arrivés !
+
+## Scène 2 — La marée
+
+💬 L'après-midi, sur la plage. La mer est très loin. Il y a du sable, des rochers, et des petites flaques d'eau.
+
+🐰 Où est la mer ?
+
+🦊 Elle est loin. C'est la marée basse.
+
+🎒 Elle revient ?
+
+🦊 Oui. Elle monte et elle descend deux fois par jour.
+
+🐰 À quelle heure elle revient ?
+
+🦊 Attends… La marée haute est à neuf heures moins le quart, ce soir.
+
+🐰 Neuf heures moins le quart ?
+
+🦊 Oui. Huit heures quarante-cinq, si tu préfères.
+
+🎒 Et maintenant, quelle heure il est ?
+
+🦊 Il est trois heures et demie.
+
+🎒 Alors je cherche des crabes ! Pendant cinq heures !
+
+## Scène 3 — Monsieur Hulot
+
+💬 Au bout de la plage, devant un vieil hôtel, il y a une statue : un monsieur grand et maigre, avec un chapeau et une pipe. Il regarde la mer.
+
+🎒 C'est qui ?
+
+🦊 C'est Monsieur Hulot. Il vient d'un vieux film, *Les Vacances de Monsieur Hulot*. Le film se passe ici, sur cette plage, devant cet hôtel.
+
+🐰 C'est un film drôle ?
+
+🦊 Très drôle. Monsieur Hulot vient en vacances au bord de la mer, et il fait des bêtises partout. Un peu comme Samo.
+
+🎒 Moi ?
+
+💬 Samo regarde la statue. Il se penche en avant, comme Monsieur Hulot. Puis il marche à grands pas bizarres, du bout de la plage jusqu'à l'hôtel.
+
+🐰 Bravo ! Tu es Monsieur Hulot !
+
+## Scène 4 — Le sentier côtier
+
+💬 Le soir, avant le dîner, ils marchent sur le sentier, au-dessus de la mer. Des rochers, des fleurs jaunes, des bateaux au loin.
+
+🎒 La mer revient !
+
+🦊 Tu vois ? Neuf heures moins le quart.
+
+🐰 Avant Saint-Marc, il y a la Dordogne. Et après ?
+
+🦊 Après Saint-Marc, c'est la Bretagne. Pontrieux.
+
+🎒 Et après la Bretagne ?
+
+🦊 Après la Bretagne… on va voir.
+
+🎒 La tour Eiffel !
+
+🐰 Samo, pendant tout le voyage, tu penses à la tour Eiffel ?
+
+🎒 Pendant tout le voyage.
+
+## Scène 5 — La chambre d'hôtes
+
+💬 Une vieille maison avec des volets bleus, à deux minutes de la plage. L'hôtesse ouvre la porte.
+
+👩 Bonsoir ! Entrez, entrez. Voilà vos chambres, au premier étage.
+
+🦊 Merci. À quelle heure est le petit-déjeuner ?
+
+👩 De huit heures à dix heures, dans la cuisine. Et les chambres, libérez-les avant onze heures, s'il vous plaît.
+
+🐰 Il y a une boulangerie près d'ici ?
+
+👩 Oui. Sortez, tournez à gauche, et continuez tout droit jusqu'à la petite place. Elle est sur la place. Cinq minutes à pied.
+
+🐰 Merci beaucoup.
+
+💬 Plus tard, sur la terrasse, Eric appelle sa mère. Il met le haut-parleur.
+
+🦊🧶 Allô, Eric ? Vous êtes où ?
+
+🦊 À Saint-Marc, maman. On arrive demain, vers midi.
+
+🦊🧶 Demain ! Ah, je suis contente ! Andrea, vous êtes là ?
+
+🐰 Oui, bonsoir, Martine !
+
+🦊🧶 Bonsoir, Andrea ! Dites-moi, vous aimez les crêpes ?
+
+🐰 J'adore les crêpes.
+
+🦊🧶 Parfait. Alors, à demain, tout le monde !
+
+💬 Eric raccroche. Il a l'air content, et un peu nerveux.
+
+🐰 Ça va ?
+
+🦊 Oui, oui. Ma mère est… très contente.
+
+🐰 Moi aussi, je suis contente.
+
+## Scène 6 — La boulangerie
+
+💬 Le lendemain, sept heures et demie. Tout le monde dort, sauf Andrea. Elle sort chercher des croissants, toute seule.
+
+💬 Elle tourne à gauche. Elle continue tout droit. Pas de place, pas de boulangerie.
+
+🐰 Pardon, monsieur. Pour aller à la boulangerie, s'il vous plaît ?
+
+👴 La boulangerie ? Vous allez trop loin. Retournez, et prenez la première rue à droite. Elle est sur la place.
+
+🐰 Merci beaucoup !
+
+💬 La place. La boulangerie. Une odeur de pain chaud.
+
+👩‍🍳 Bonjour, madame !
+
+🐰 Bonjour. Je voudrais quatre croissants et une baguette, s'il vous plaît.
+
+👩‍🍳 Voilà. Ça fait six euros vingt.
+
+💬 Quand elle revient, Eric est devant la porte, en T-shirt, les cheveux en bataille.
+
+🦊 Ah, te voilà ! Je te cherche partout.
+
+🐰 Voilà les croissants. Et je demande mon chemin en français, maintenant.
+
+🦊 Bravo.
+
+🎒 Croissants !
+
+💬 Une heure plus tard, la voiture est prête.
+
+🧭 Destination : Pontrieux. Durée : trois heures.
+
+🦊 On y va.
+
+💬 Dans la voiture, sous le pull, la boîte en noyer attend toujours. Demain, c'est la fête.
+
+**Faits à vérifier (chapitre 6)**
+- Sarlat → Saint-Marc-sur-Mer : environ 450 km ; Saint-Marc → Pontrieux : environ 270 km, trois heures.
+- Saint-Marc-sur-Mer (commune de Saint-Nazaire) : la plage, l'Hôtel de la Plage, la statue de Monsieur Hulot (Jacques Tati, *Les Vacances de M. Hulot*, 1953, tourné à Saint-Marc).
+- Le sentier des douaniers le long de la côte.
+- Marées : deux marées hautes par jour, environ six heures entre basse et haute mer ; l'heure du soir (20 h 45) reste un exemple.
 
 ---
 

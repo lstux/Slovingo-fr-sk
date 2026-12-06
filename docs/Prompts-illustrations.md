@@ -219,3 +219,44 @@ Style: hand-drawn 2D illustration for an original illustrated book (not 3D, not 
 ## Ensuite
 
 Une illustration par chapitre pour la fiche 05, sur le même principe : planches jointes, photo de référence du lieu (lien Commons), prompt complet par scène. À préparer quand l'histoire sera écrite et relue.
+
+---
+
+## 05. Dordogne — Le marché de Sarlat
+
+Fiche : `md/10_Series_05_Dordogne_05_le-marche-de-sarlat.md` → image `img/illus_05.jpg`
+
+**À joindre** : la planche n° 1, la planche n° 2, et une photo de référence du marché de Sarlat (vieille ville en pierre dorée, étals sous des parasols), à choisir sur Wikimedia Commons (catégorie *Markets in Sarlat-la-Canéda*) ; à noter ici avec son auteur et sa licence.
+
+```
+Use the attached model sheets for the characters (keep them exactly as designed): the first sheet for the adult red fox and the adult grey hare, the second sheet for Samo, the small grey hare child. Use the attached photo as the reference for the place: the old town of Sarlat, honey-coloured stone houses with steep stone-slab roofs, a market in the narrow street.
+
+Scene: A hand-drawn illustration for an original illustrated book. A sunny Wednesday morning market in Sarlat, stalls with goat cheeses, walnuts, strawberries and bread, many ordinary human shoppers. In the foreground, at the end of the market, an old human craftsman with a white beard and an apron hands a small polished walnut-wood box tied with a red ribbon to the adult grey hare, Andrea, who takes it with a happy, secret smile, glancing over her shoulder. In the background, a few metres away, the adult red fox, Eric, is busy tasting cheese at a cheese stall and sees nothing. Between them, the small grey hare child, Samo, has turned round, has seen everything, and puts a finger on his lips: shh. Ordinary humans are drawn in the same 2D style and find the animals completely normal.
+
+Characters: Eric, an adult male red fox in his forties (bright orange fur, grey-black ear tips, cream muzzle and chest, a few grey hairs on the cheeks, friendly slightly tired eyes), wearing a blue zip hoodie over a white T-shirt; Andrea, an adult female grey hare in her forties (grey fur, a white blaze from forehead to muzzle, long ears with pink insides, her left ear folded down, calm amused look), wearing a mint-green top; Samo, an 8-year-old male grey hare (same grey fur and white blaze as Andrea, both ears standing up, big curious eyes), in a navy T-shirt with a small mountain print and a red backpack, drawn with small child proportions (large round head, short body).
+
+Style: hand-drawn 2D illustration for an original illustrated book (not 3D, not pixel art): clean ink outlines, flat colours with soft cel shading, expressive faces. Detailed realistic painted background faithful to the reference photo. 16:9 landscape, 1920×1080. No text, no letters, no speech bubbles, no logos, no watermark.
+```
+
+**Crédit** : « Illustration générée avec Google Gemini, d'après une photo de [auteur] (Wikimedia Commons, [licence]) » ; si la photo est sous CC BY-SA, l'illustration reste sous la même licence.
+
+---
+
+## 06. Saint-Marc — La chambre d'hôtes
+
+Fiche : `md/10_Series_06_SaintMarc_05_la-chambre-dhotes.md` → image `img/illus_06.jpg`
+
+**À joindre** : la planche n° 1, la planche n° 2, et une photo de référence de la côte de Saint-Marc-sur-Mer au coucher du soleil, à choisir dans la catégorie Commons *Saint-Marc-sur-Mer* ; à noter ici avec son auteur et sa licence.
+
+```
+Use the attached model sheets for the characters (keep them exactly as designed): the first sheet for the adult red fox and the adult grey hare, the second sheet for Samo, the small grey hare child. Use the attached photo as the reference for the place: the Atlantic coast at Saint-Marc-sur-Mer, a small sandy beach between rocks, the ocean, an evening sky.
+
+Scene: A hand-drawn illustration for an original illustrated book. Evening, golden-pink light, the tide coming back in. On the small terrace of an old seaside guest house with blue shutters and hydrangeas, the adult red fox, Eric, holds his phone flat in front of him on loudspeaker, talking with a happy but slightly nervous face. Next to him, the adult grey hare, Andrea, leans towards the phone with a warm smile, as if saying good evening to someone she has never met. On the beach below, the small grey hare child, Samo, walks with big funny steps, bent forward, arms behind his back, imitating someone, leaving footprints in the wet sand. Ordinary humans in the distance are drawn in the same 2D style.
+
+Characters: Eric, an adult male red fox in his forties (bright orange fur, grey-black ear tips, cream muzzle and chest, a few grey hairs on the cheeks, friendly slightly tired eyes), wearing a blue zip hoodie over a white T-shirt; Andrea, an adult female grey hare in her forties (grey fur, a white blaze from forehead to muzzle, long ears with pink insides, her left ear folded down, calm amused look), wearing a mint-green top; Samo, an 8-year-old male grey hare (same grey fur and white blaze as Andrea, both ears standing up, big curious eyes), in a navy T-shirt with a small mountain print and a red backpack, drawn with small child proportions (large round head, short body).
+
+Style: hand-drawn 2D illustration for an original illustrated book (not 3D, not pixel art): clean ink outlines, flat colours with soft cel shading, expressive faces. Detailed realistic painted background faithful to the reference photo. 16:9 landscape, 1920×1080. No text, no letters, no speech bubbles, no logos, no watermark.
+```
+
+**Crédit** : « Illustration générée avec Google Gemini, d'après une photo de [auteur] (Wikimedia Commons, [licence]) ».
+
