@@ -260,3 +260,39 @@ Style: hand-drawn 2D illustration for an original illustrated book (not 3D, not 
 
 **Crédit** : « Illustration générée avec Google Gemini, d'après une photo de [auteur] (Wikimedia Commons, [licence]) ».
 
+---
+
+## 07. Pontrieux — La fête
+
+Fiche : `md/10_Series_07_Pontrieux_05_la-fete.md` → image `img/illus_07.jpg`
+
+**À joindre** : la planche n° 1, la planche n° 2, et une photo de référence de Pontrieux (maisons de pierre et lavoirs fleuris au bord du Trieux), à choisir dans la catégorie Commons *Pontrieux* ; à noter ici avec son auteur et sa licence.
+
+```
+Use the attached model sheets for the characters (keep them exactly as designed): the first sheet for the adult red fox Eric, the adult grey hare Andrea, Hugo the 9-year-old young fox with the red cap and striped T-shirt, and Lola the 6-year-old sandy hare in the yellow dress; the second sheet for Claire the beige rabbit, Michel the elderly fox with the navy jumper and flat cap, Martine the elderly vixen with round glasses on a chain and a pale green cardigan, and Samo, the small grey hare child. Use the attached photo as the reference for the place: an old Breton stone house by a small river, blue hydrangeas, a flowered wash-house on the water.
+
+Scene: A hand-drawn illustration for an original illustrated book. A sunny Saturday afternoon in the garden of the old family stone house by the river. A long table with a white tablecloth, flowers, bunting between the trees, glasses, a big cake. Ordinary human neighbours and cousins sit around the table. In the centre, Martine, the elderly vixen, holds in her open palm a tiny white pebble that Samo, the small grey hare child, has just given her; Samo stands in front of her, very serious and proud. Next to Martine, Michel, the elderly fox, holds a small polished walnut-wood box with a red ribbon. Andrea, the adult grey hare, stands a little behind, smiling, slightly moved. Eric, the adult red fox, looks at Andrea rather than at the gifts, then pretends to look at his glass. Claire, the beige rabbit, laughs; Hugo and Lola peek under the table. Ordinary humans are drawn in the same 2D style and find the animals completely normal.
+
+Style: hand-drawn 2D illustration for an original illustrated book (not 3D, not pixel art): clean ink outlines, flat colours with soft cel shading, expressive faces. Detailed realistic painted background faithful to the reference photo. 16:9 landscape, 1920×1080. No text, no letters, no speech bubbles, no logos, no watermark.
+```
+
+**Crédit** : « Illustration générée avec Google Gemini, d'après une photo de [auteur] (Wikimedia Commons, [licence]) ».
+
+---
+
+## 08. Bréhat — La journée racontée
+
+Fiche : `md/10_Series_08_Brehat_05_la-journee-racontee.md` → image `img/illus_08.jpg`
+
+**À joindre** : la planche n° 1, la planche n° 2, et une photo de référence de Bréhat (rochers de granit rose, phare du Paon ou du Rosédo), à choisir dans la catégorie Commons *Île-de-Bréhat* ; à noter ici avec son auteur et sa licence.
+
+```
+Use the attached model sheets for the characters (keep them exactly as designed): the first sheet for the adult red fox Eric, the adult grey hare Andrea, Hugo the 9-year-old young fox with the red cap and striped T-shirt, and Lola the 6-year-old sandy hare in the yellow dress; the second sheet for Claire the beige rabbit, Michel the elderly fox with the navy jumper and flat cap, Martine the elderly vixen with round glasses on a chain and a pale green cardigan, and Samo, the small grey hare child. Use the attached photo as the reference for the place: the island of Bréhat, pink granite rocks, a lighthouse, the sea and small islands.
+
+Scene: A hand-drawn illustration for an original illustrated book. Late afternoon on the island of Bréhat, warm light, pink granite rocks above a turquoise sea, a lighthouse in the distance, a few bicycles leaning on a low stone wall. Andrea, the adult grey hare, stands on top of a big pink rock looking at the sea and the islands, the wind in her ears, enchanted. Below, Eric, the adult red fox, sits on a rock and looks at her rather than at the sea. In the shallow water, Samo, the small grey hare child, is swimming and shouting because the water is cold, while Hugo, the young fox with the red cap, pushes a bicycle with a muddy knee, and Lola, the small sandy hare, holds Samo's towel. Claire, the beige rabbit, takes a photo with her phone. No cars anywhere.
+
+Style: hand-drawn 2D illustration for an original illustrated book (not 3D, not pixel art): clean ink outlines, flat colours with soft cel shading, expressive faces. Detailed realistic painted background faithful to the reference photo. 16:9 landscape, 1920×1080. No text, no letters, no speech bubbles, no logos, no watermark.
+```
+
+**Crédit** : « Illustration générée avec Google Gemini, d'après une photo de [auteur] (Wikimedia Commons, [licence]) ».
+

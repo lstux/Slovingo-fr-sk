@@ -40,6 +40,9 @@ Photos de Wikimedia Commons. Une image est sous la licence de son auteur : à ci
 | Saint-Marc 04 | *à trouver* | le sentier des douaniers à Saint-Marc | | |
 | Saint-Marc 05 | `Morning-breakfast-croissant_(24244330501).jpg` | Morning-breakfast-croissant (24244330501).jpg | Pixel.la | CC0 |
 | Saint-Marc 06 | `Morning_baguettes.jpg` | Morning baguettes.jpg | Julie Kertesz | à vérifier (Flickr) |
+| Pontrieux 01 à 04, 06 | *à trouver* | la maison de pierre, les lavoirs fleuris, le jardin, la rivière le soir | | |
+| Pontrieux 05 | `Set_dinner_table.jpg` | Set dinner table.jpg (à remplacer par une table de fête dans un jardin) | à vérifier | à vérifier |
+| Bréhat 01 à 06 | *à trouver* | la Vapeur du Trieux, Paimpol, la pointe de l'Arcouest, Bréhat (rochers roses, phare) | | |
 | Nice 01 | `Nice_from_Castle_Hill_01.jpg` | Nice from Castle Hill 01.jpg | Spike | CC BY-SA 4.0 |
 | Nice 02 | `Nice_Promenade_des_Anglais_Plage_1.jpg` | Nice Promenade des Anglais Plage 1.jpg | Zairon | CC BY-SA 4.0 |
 | Nice 03 | `Nice-Saleya2-20071102.jpg` | Nice-Saleya2-20071102.jpg | Patrice Semeria | Domaine public |

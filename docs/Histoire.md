@@ -2,7 +2,7 @@
 
 *22 novembre 2026. Plan du nouveau parcours (voir `Concept-adulte.md` v0.2), avant l'écriture du texte complet. La version précédente de l'histoire (12 chapitres, de Lyon à Saint-Marc) est archivée dans `docs/archive/Histoire-v1.md` : on y reprend ce qui marche encore (Lyon, la Côte d'Azur, la Camargue, le Trieux, Bréhat).*
 
-**État** : chapitres 1 à 6 écrits en entier ; plan des chapitres 7 à 10, 6 scènes chacun. Pour chaque scène : ce qui se passe, et une ou deux répliques qui donnent le ton. Le texte complet viendra ensuite, chapitre par chapitre.
+**État** : chapitres 1 à 8 écrits en entier ; plan des chapitres 9 et 10, 6 scènes chacun. Pour chaque scène : ce qui se passe, et une ou deux répliques qui donnent le ton. Le texte complet viendra ensuite, chapitre par chapitre.
 
 ## Conventions
 
@@ -1094,29 +1094,311 @@
 
 # Chapitre 7 — Pontrieux
 
-*L'arrivée dans la maison de famille, et la fête des 40 ans. Le passé composé arrive avec les histoires de la famille.*
+*L'arrivée dans la maison de famille, au bord du Trieux, et la fête des 40 ans. Le passé composé arrive avec les histoires de la famille.*
 
-1. **La maison** : une vieille maison de pierre, au bord du Trieux. Michel et Martine accueillent tout le monde. Martine : *Andrea ! Enfin ! Eric nous a tellement parlé de vous.* Eric, soudain très occupé avec les valises. Andrea les vouvoie (c'est juste) ; Martine l'embrasse quand même.
-2. **Les souvenirs** : Martine montre les photos ; Michel raconte : *On s'est mariés ici, il y a quarante ans.* Le passé composé, par petites phrases.
-3. **Le port et les lavoirs** : promenade dans Pontrieux, les lavoirs fleuris le long de la rivière. *Il y a des fleurs partout.*
-4. **Claire arrive** : Claire, Hugo et Lola débarquent. Les trois enfants se retrouvent comme s'ils s'étaient quittés hier. *On est arrivés !*, crie Lola.
-5. **La fête** : la grande table dans le jardin, le repas, les cadeaux. Le caillou de Samo, le cadeau d'Andrea. Martine, émue : *On peut se tutoyer, Andrea ?*
-6. **Après la fête** : la nuit tombe, les enfants dorment, les adultes rangent. Michel et Eric parlent un peu de la maison. Andrea sur le pas de la porte ; Eric la rejoint ; ils ne disent rien. *Signal perdu*, annonce la navigation dans la voiture, à elle-même.
+*Texte complet, 6 décembre 2026.*
+
+## Scène 1 — La maison
+
+💬 Pontrieux, vendredi, midi. Une vieille maison de pierre au bord de la rivière, avec des hortensias bleus devant la porte. Michel et Martine attendent sur le pas de la porte.
+
+🦊🧶 Les voilà ! Michel, ils sont là !
+
+🦊 Bonjour, maman. Bonjour, papa.
+
+🦊🧶 Andrea ! Enfin ! Eric nous a tellement parlé de vous.
+
+💬 Eric devient soudain très occupé avec les valises.
+
+🐰 Bonjour, Martine. Bonjour, Michel. Merci pour l'invitation.
+
+🦊⚓ Bienvenue à Pontrieux. Vous avez fait bonne route ?
+
+🐰 Très bonne. Longue, mais très bonne.
+
+🦊🧶 Et voilà Samo ! Bonjour, Samo. Tu as faim ? J'ai préparé des crêpes.
+
+🎒 Oui !
+
+🦊🧶 On a préparé vos chambres en haut. Entrez, entrez !
+
+💬 Andrea vouvoie Martine, comme il faut. Martine l'embrasse quand même, sur les deux joues.
+
+## Scène 2 — Les souvenirs
+
+💬 Après le repas, Martine sort un vieil album de photos. Tout le monde s'assoit autour de la table.
+
+🦊🧶 Regardez. Là, c'est notre mariage. Ici, dans le jardin, il y a quarante ans.
+
+🐰 Vous êtes très beaux !
+
+🦊⚓ On a fait la fête pendant deux jours. Mon père a chanté toute la nuit.
+
+🦊🧶 Et là, c'est Eric. Il a six ans. Il a eu son premier vélo, et il a pris la route… jusqu'à la rivière.
+
+🎒 Plouf ?
+
+🦊🧶 Plouf !
+
+🦊 Maman…
+
+🐰 Eric, tu as fait du canoë, après ?
+
+🦊⚓ Jamais. Il a vu la rivière de trop près, ce jour-là.
+
+💬 Andrea rit. Samo rit. Eric aussi, finalement.
+
+## Scène 3 — Les lavoirs
+
+💬 L'après-midi, promenade dans Pontrieux. Le long du Trieux, il y a de vieux lavoirs, en bois et en pierre, pleins de fleurs.
+
+🐰 Qu'est-ce que c'est ?
+
+🦊⚓ Ce sont des lavoirs. Avant, les femmes lavaient le linge ici, dans la rivière.
+
+🎒 Il y a des fleurs partout !
+
+🦊⚓ Aujourd'hui, c'est le vendredi 14. Demain, le samedi 15, c'est la fête. Et dimanche 16…
+
+🦊 Dimanche, on prend le petit train.
+
+🎒 Un train ?
+
+🦊⚓ Un train à vapeur. Il passe juste devant la maison.
+
+🐰 Michel, vous habitez ici depuis longtemps ?
+
+🦊⚓ Depuis toujours. Mes parents ont habité ici, mes grands-parents aussi.
+
+## Scène 4 — Claire arrive
+
+💬 Le soir, une voiture s'arrête devant la maison. Les portes s'ouvrent. Lola sort la première.
+
+🐇 On est arrivés !
+
+🧢 Samo ! Samo !
+
+🎒 Hugo ! Lola !
+
+💬 Les trois enfants courent dans le jardin, comme de vieux amis.
+
+🐰🌴 Bonsoir, tout le monde ! Maman, papa ! Andrea, tu as survécu à mon frère ?
+
+🐰 Très bien. Il a même trouvé la route, une fois ou deux.
+
+🦊 Merci, Andrea.
+
+🐰🌴 Samo, tu as vu la mer ?
+
+🎒 J'ai vu l'océan ! Et des flamants roses ! Et j'ai fait du canoë !
+
+🐰🌴 Bravo ! Tu parles très bien français, maintenant.
+
+🎒 Un peu.
+
+## Scène 5 — La fête
+
+💬 Samedi. Dans le jardin, une grande table avec une nappe blanche, des fleurs, des guirlandes. Les voisins, les cousins, les amis. Le soleil, et un peu de vent.
+
+🦊 Joyeux anniversaire de mariage, papa ! Joyeux anniversaire, maman !
+
+🦊🧶 Merci, mon grand.
+
+🧢 Quarante ans ! C'est vieux !
+
+🐰🌴 Hugo !
+
+💬 Arrivent les cadeaux. Samo s'approche, très sérieux, et ouvre sa main : un petit caillou blanc.
+
+🎒 Pour vous. Un caillou de Camargue.
+
+🦊🧶 Oh, Samo… Merci. Je vais le mettre près de la fenêtre.
+
+💬 Puis Andrea donne sa boîte en noyer, avec son ruban.
+
+🐰 Je vous souhaite encore quarante ans de bonheur. C'est une boîte pour les souvenirs.
+
+🦊🧶 Elle est magnifique. Merci, Andrea.
+
+🦊 Tu l'as trouvée où ?
+
+🐰 À Sarlat. Tu n'as rien vu.
+
+🦊⚓ À la santé des mariés !
+
+🦊🧶 Andrea… On peut se tutoyer ?
+
+🐰 Avec plaisir, Martine.
+
+🦊🧶 Alors, bienvenue dans la famille. Enfin… bienvenue à la maison.
+
+💬 Eric regarde son verre, très intéressé.
+
+## Scène 6 — Après la fête
+
+💬 La nuit tombe. Les enfants dorment, tous les trois dans la même chambre. Les adultes rangent les chaises.
+
+🦊⚓ Belle fête, non ?
+
+🦊 Très belle, papa.
+
+🦊⚓ Elle est bien, Andrea.
+
+🦊 Oui. Elle est bien.
+
+💬 Andrea est assise sur le pas de la porte. La rivière fait un petit bruit dans le noir. Eric vient s'asseoir à côté d'elle. Ils ne disent rien.
+
+💬 Dans la voiture, garée devant la maison, l'écran de la navigation s'allume tout seul.
+
+🧭 Signal perdu.
+
+**Faits à vérifier (chapitre 7)**
+- Pontrieux : « Petite Cité de Caractère » au bord du Trieux ; une cinquantaine de lavoirs fleuris le long de la rivière ; un petit port.
+- Le train touristique à vapeur du Trieux (Paimpol – Pontrieux, en été), halte à Pontrieux.
+- Hortensias bleus, maisons de pierre : typiques de la Bretagne nord.
 
 ---
 
 # Chapitre 8 — Le Trieux et Bréhat
 
-*Deux jours encore en Bretagne : le petit train le long du Trieux jusqu'à Paimpol, puis le bateau pour l'île de Bréhat.*
+*Dimanche, toute la famille prend le petit train à vapeur le long du Trieux jusqu'à Paimpol, puis le bateau pour l'île de Bréhat. Le soir, chacun raconte sa journée. Le lendemain, on se dit au revoir.*
 
-1. **La halte** : le petit train part juste de l'autre côté de la rue. Toute la famille monte. Hugo et Samo se disputent la fenêtre.
-2. **Le long du Trieux** : la rivière, les bois, les oiseaux, les bateaux. *On est allés jusqu'à Paimpol en train.* Passé composé avec *être*.
-3. **Le bateau** : de la pointe de l'Arcouest à Bréhat. Lola a peur des vagues, Samo lui tient la main.
-4. **Bréhat** : pas de voitures, des vélos, des rochers roses, un phare. La navigation n'a rien à dire. Andrea : *C'est presque aussi beau qu'Annecy.* Eric : *Presque ?*
-5. **La journée racontée** : le soir, chacun raconte à Michel et Martine : *Je suis montée au phare*, *Je me suis baigné*, *Je n'ai pas vu de dauphins.*
-6. **La dernière soirée** : on fait les sacs. Claire repart le lendemain avec les enfants ; adieux des enfants (*À Paris ? Non, à Cannes !*). Martine donne à Andrea un pot de confiture et une invitation : *Revenez quand vous voulez. Revenez quand tu veux.*
+*Texte complet, 6 décembre 2026.*
 
-**Reprise** : l'ancien chapitre 10 (Pontrieux, Paimpol, Bréhat) donne la matière.
+## Scène 1 — Le petit train
+
+💬 Dimanche matin. Le petit train à vapeur arrive de l'autre côté de la rue, dans un nuage de fumée blanche.
+
+🎒 Le train ! Le train est arrivé !
+
+🦊🧶 Tout le monde est prêt ? Les chapeaux, l'eau, les crêpes ?
+
+🧢 La fenêtre ! Je veux la fenêtre !
+
+🎒 Non, moi !
+
+🐰🌴 Hugo, Samo… Une fenêtre chacun. Il y a beaucoup de fenêtres.
+
+💬 Tout le monde est monté. Le train part. Lola est montée sur les genoux de Michel.
+
+🦊⚓ Bon voyage, tout le monde !
+
+## Scène 2 — Le long du Trieux
+
+💬 Le train longe la rivière. Des bois, des oiseaux, des bateaux posés sur la vase. La marée est basse.
+
+🐰 Les bateaux sont par terre !
+
+🦊⚓ C'est la marée. Ce soir, ils vont flotter.
+
+🎒 Comme à Saint-Marc !
+
+💬 Le train s'arrête près d'un vieux manoir, au milieu des arbres. On descend, on se promène, on remonte.
+
+🦊 Tu es déjà allée dans un train à vapeur, Andrea ?
+
+🐰 Non, c'est la première fois. Je suis allée dans les Tatras en petit train, une fois. Mais pas à vapeur.
+
+💬 À midi, ils sont arrivés à Paimpol. Un port, des voiliers, des mouettes.
+
+🦊🧶 On est allés jusqu'à Paimpol en train. Maintenant, le bateau !
+
+## Scène 3 — Le bateau
+
+💬 La pointe de l'Arcouest. Un petit bateau attend au bout du quai. Au loin, des îles et des rochers.
+
+🦊⚓ Bréhat, c'est là-bas. Dix minutes de bateau.
+
+🐇 J'ai peur des vagues.
+
+🎒 Moi, je n'ai pas peur. Tu veux ma main ?
+
+💬 Lola prend la main de Samo. Elle ne la lâche plus.
+
+🐰🌴 On y va ?
+
+🧢 On y va !
+
+💬 Le bateau part. Les vagues sont petites, mais Lola ferme les yeux pendant tout le voyage.
+
+🎒 On y est, Lola. Tu peux ouvrir les yeux.
+
+## Scène 4 — Bréhat
+
+💬 L'île de Bréhat. Pas de voitures. Des vélos, des petits chemins, des murs de pierre, des fleurs, des rochers roses. Au bout de l'île, un phare.
+
+🧭 …
+
+🦊 Elle ne dit rien ?
+
+🐰 Il n'y a pas de routes. Elle se repose.
+
+🎒 On se baigne ?
+
+🦊🧶 L'eau est froide, Samo !
+
+🎒 Pas grave !
+
+💬 Andrea monte sur un rocher. Elle regarde la mer, les îles, le phare.
+
+🐰 C'est… presque aussi beau qu'Annecy.
+
+🦊 Encore presque ?
+
+🐰 Encore presque.
+
+## Scène 5 — La journée racontée
+
+💬 Le soir, à Pontrieux. Tout le monde est fatigué, plein de sel et de soleil. Michel et Martine n'ont pas pris le bateau : ils sont restés au port de Paimpol, avec un café. Alors chacun raconte.
+
+🦊⚓ Alors ? Racontez !
+
+🎒 Je me suis baigné ! L'eau était froide. Très froide !
+
+🐰 Je suis montée au phare. Il y a une vue incroyable.
+
+🧢 Moi, j'ai fait du vélo. Je suis tombé deux fois.
+
+🐇 Moi, j'ai eu peur dans le bateau. Mais Samo m'a donné la main.
+
+🐰🌴 On a cherché des dauphins. On n'a pas vu de dauphins.
+
+🦊 Moi, je n'ai rien fait. Je me suis assis sur un rocher, et j'ai regardé la mer.
+
+🦊🧶 Toute la journée ?
+
+🦊 Presque.
+
+💬 Martine regarde Andrea, puis Eric. Elle ne dit rien. Mais elle sourit.
+
+## Scène 6 — La dernière soirée
+
+💬 Lundi soir. Demain matin, Claire repart à Cannes avec les enfants. Eric, Andrea et Samo repartent aussi, vers le Mont-Saint-Michel. On fait les sacs.
+
+🐇 Samo, on se revoit quand ?
+
+🎒 À Paris ?
+
+🧢 Non ! À Cannes !
+
+🎒 À Cannes, alors. Ou en Slovaquie !
+
+💬 Martine apporte un pot de confiture et le met dans les mains d'Andrea.
+
+🦊🧶 Confiture de fraises. Faite à la maison.
+
+🐰 Merci, Martine. Merci pour tout.
+
+🦊🧶 Revenez quand vous voulez… Pardon. Reviens quand tu veux, Andrea.
+
+🐰 Je vais revenir. C'est promis.
+
+💬 Sur la cheminée, à côté de la boîte en noyer, il y a un petit caillou blanc.
+
+**Faits à vérifier (chapitre 8)**
+- La Vapeur du Trieux : train touristique à vapeur entre Paimpol et Pontrieux (saison d'été), arrêt au manoir de Traou Nez avec animation ; horaires et sens de circulation à confirmer.
+- Embarquement pour Bréhat à la pointe de l'Arcouest (Ploubazlanec), traversée d'une dizaine de minutes.
+- Bréhat : pas de voitures (circulation interdite aux visiteurs), vélos, granit rose, phare du Paon et phare du Rosédo ; dauphins observés de temps en temps dans l'archipel.
 
 ---
 
